@@ -2,7 +2,7 @@
 // Bolna documents no signature, so the secret rides in the URL and every request without it is rejected.
 // Bolna posts the execution object on every status change; only a terminal status (completed, …) runs the pipeline,
 // the rest are logged. Repeats of the same call are dropped by the pipeline (hasCall).
-import { waitUntil } from '@vercel/functions';
+import { waitUntil } from '../lib/wait.js';
 import { secretOk } from '../lib/auth.js';
 import { callKey, isFinal, isOutbound, toCall } from '../lib/bolna.js';
 import { processCall } from '../lib/pipeline.js';

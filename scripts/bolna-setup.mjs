@@ -2,11 +2,12 @@
 //   npm run bolna:setup                 dry run: lists agents, shows what would change (no changes, no secrets printed)
 //   npm run bolna:setup -- --apply      PATCH /v2/agent/{id} on the existing Aangan agent (BOLNA_AGENT_ID, else the agent named "Aangan…")
 //   npm run bolna:setup -- --create     POST /v2/agent, only if no Aangan agent exists yet
+//   npm run bolna:setup -- --new        POST /v2/agent even if one exists (a separate Aangan Studio agent; the old one is untouched)
 // Needs BOLNA_API_KEY, BOLNA_WEBHOOK_SECRET and PUBLIC_BASE_URL in the environment (.env). Never places a call.
 import { readFileSync } from 'node:fs';
 
 const { BOLNA_API_KEY: key, BOLNA_AGENT_ID, BOLNA_WEBHOOK_SECRET: secret, PUBLIC_BASE_URL: base } = process.env;
-const apply = process.argv.includes('--apply'), create = process.argv.includes('--create');
+const apply = process.argv.includes('--apply'), create = process.argv.includes('--create'), forceNew = process.argv.includes('--new');
 if (!key) { console.error('Set BOLNA_API_KEY in the environment (.env).'); process.exit(1); }
 
 const api = async (method, path, body) => {
@@ -25,7 +26,7 @@ const agents = Array.isArray(list) ? list : list.agents ?? list.data ?? [];
 console.log(`${agents.length} agent(s) on the account:`);
 for (const a of agents) console.log(` - ${a.agent_name ?? a.name}  ${a.id ?? a.agent_id}`);
 const found = agents.find(a => (a.id ?? a.agent_id) === BOLNA_AGENT_ID) ?? agents.find(a => /aangan/i.test(a.agent_name ?? a.name ?? ''));
-const id = found && (found.id ?? found.agent_id);
+const id = forceNew ? null : found && (found.id ?? found.agent_id); // --new: a separate agent even if one exists
 console.log(id ? `Aangan agent: ${found.agent_name ?? found.name} (${id})` : 'No Aangan agent found.');
 if (!webhook) console.log('Note: BOLNA_WEBHOOK_SECRET / PUBLIC_BASE_URL not set, so webhook_url would be left unchanged.');
 console.log(`Prompt: ${prompt.length} chars. Welcome: "${WELCOME}".`);
@@ -33,7 +34,7 @@ console.log(`Prompt: ${prompt.length} chars. Welcome: "${WELCOME}".`);
 if (id && apply) {
   await api('PATCH', `/v2/agent/${id}`, { agent_config: { agent_welcome_message: WELCOME, ...(webhook && { webhook_url: webhook }) }, agent_prompts: { task_1: { system_prompt: prompt } } });
   console.log(`Updated ${id}. Set BOLNA_AGENT_ID=${id} in .env.`);
-} else if (!id && create) {
+} else if (!id && (create || forceNew)) {
   const out = await api('POST', '/v2/agent', {
     agent_config: { agent_name: 'Aangan Studio', agent_welcome_message: WELCOME, ...(webhook && { webhook_url: webhook }), tasks: [{ task_type: 'conversation',
       toolchain: { execution: 'sequential', pipelines: [['transcriber', 'llm', 'synthesizer']] },
