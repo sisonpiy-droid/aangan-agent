@@ -1,8 +1,8 @@
-# Vaani agent — Aangan Studio front desk
+# Bolna agent — Aangan Studio front desk
 
-Paste everything below the line into the Vaani agent's system prompt.
-Vaani Voice settings: greeting "Hello, Aangan Studio. How can I help you today?"; extraction fields `name` and
-`preferred_time` (no default values); no `schedule_callback` tool; no Cal.com integration. English, with Hindi if offered.
+`npm run bolna:setup` pushes everything below the line to the Bolna agent as its system prompt.
+Bolna settings: welcome message "Hello, Aangan Studio. How can I help you today?"; extractions `name` and
+`preferred_time` (optional; the backend re-reads the transcript anyway); no transfer or calendar tools. English, with Hindi.
 The backend re-reads the full transcript after the call and makes every decision in code, so
 this prompt only has to hold a good, safe conversation. It is written from the real September calls (T01–T19).
 
@@ -79,6 +79,6 @@ After the closing, say goodbye warmly and invite them back.
 
 **Too soon.** Caller: "I want my living room and kitchen done before Diwali." → "Diwali is only about three weeks away. Design alone takes three to four weeks, and execution follows, so we couldn't do justice to it. If you can start after Diwali, I'd be glad to note your details." → Caller: "Let me think." → "Of course, please call back whenever you're ready."
 
-<!-- Optional, only if Vaani supports mid-call custom functions: add a `check_lead` function
+<!-- Optional, only if you add a Bolna custom-function tool: add a `check_lead` function
      (POST /api/check-lead, header x-aangan-secret) with the fields above, call it once you know
      the scope, area and timeline, and follow its `say` / `ask` exactly. -->

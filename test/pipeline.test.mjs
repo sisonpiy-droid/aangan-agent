@@ -1,4 +1,4 @@
-// End to end: Vaani payload → pipeline → (stubbed) HubSpot + Telegram, Supabase in memory.
+// End to end: Bolna payload → pipeline → (stubbed) HubSpot + Telegram, Supabase in memory.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';

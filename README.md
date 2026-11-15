@@ -1,6 +1,6 @@
 # Aangan AI front desk (MESA Case 03)
 
-Every call to Aangan Studio is answered by a Vaani Voice voice agent, 24/7. After the call the backend
+Every call to Aangan Studio is answered by a Bolna voice agent, 24/7. After the call the backend
 extracts the enquiry, **qualifies it with deterministic rules**, records it in Supabase, syncs it to
 HubSpot, gives qualified callers a Calendly link to book a real consultation slot, and hands off to
 humans on Telegram.
@@ -9,7 +9,7 @@ humans on Telegram.
 
 ```
             ┌──────────── call ────────────┐
-Caller ──► Vaani Voice (voice agent, en/hi) │
+Caller ──► Bolna (voice agent, en/hi) │
             └─ call_started / call_postprocessing (?key=) ─► /api/call-ended ─(waitUntil)─► processCall()
                                                          1. Gemini: transcript → lead JSON   (extraction only)
                                                          2. merge a redial from the same number ≤ 30 min
@@ -26,7 +26,7 @@ Nikhil ──► dashboard (/api/stats, open) ─► "Retry failed syncs" ─►
 
 | Component | Owns | Never does |
 |---|---|---|
-| **Vaani Voice** | inbound calls, voice conversation (English, Hindi), post-call webhooks with transcript and entities | decide a status; quote a price; state availability |
+| **Bolna** | inbound calls, voice conversation (English, Hindi), post-call webhooks with transcript and entities | decide a status; quote a price; state availability |
 | **Gemini** | transcript → structured lead | decide a status |
 | **`lib/rules.js`** | `QUALIFIED` · `NEEDS_INFO` (live only) · `NEEDS_REVIEW` · `DECLINED` · `ESCALATE` | — |
 | **Supabase** | calls, transcripts, leads, statuses, HubSpot IDs, Calendly IDs, Telegram records, cost, audit trail | — |
@@ -78,26 +78,23 @@ All thresholds are named constants at the top of `lib/rules.js`, to tune with Ni
 
 ## Integrations
 
-### Vaani Voice
-Platform: **Vaani Voice** (app.vaanivoice.ai, docs at docs.vaanivoice.ai/guides/webhook-setup). The adapter is `lib/vaani.js`.
-- Webhook (Settings → Webhooks): `https://<app>/api/call-ended?key=<VAANI_WEBHOOK_SECRET>`. Vaani documents **no
+### Bolna
+Platform: **Bolna** (app.bolna.ai, docs at www.bolna.ai/docs). The adapter is `lib/bolna.js`; `npm run bolna:setup` pushes `prompt/agent.md`, the welcome message and the webhook URL to the agent through the REST API (`GET /v2/agent/all`, `PATCH /v2/agent/{id}`; dry run by default, `--apply` to change, `--create` only if no Aangan agent exists).
+- Webhook (agent → Extractions tab → Webhook URL): `https://<app>/api/call-ended?key=<BOLNA_WEBHOOK_SECRET>`. Bolna documents **no
   signature**, so the secret is in the URL (constant-time compare; missing/wrong key or an unset secret → 401). Keep
-  that URL private.
-- `call_started` → `{ room_name, phone_number }` is saved in `events`. That's where the **caller ID** comes from:
-  `call_postprocessing` doesn't document a phone field (we use one if it's there).
-- `call_postprocessing` → `data.{ call_id, room_name, call_duration (milliseconds), transcript (text: "[hh:mm:ss] AGENT: …
-  USER: …"), entities {name, preferred_time}, summary, recording_url }` → parsed into AGENT/CALLER lines → pipeline.
+  that URL private. Bolna sends from `13.203.39.153`, `13.126.9.249`, `13.202.133.53`.
+- The body is the **execution object**, posted on every status change. Non-terminal statuses are logged only; a terminal one
+  (`completed`, …) runs the pipeline: `id`, `conversation_duration` (seconds), `transcript` ("assistant: …
+user: …") →
+  AGENT/CALLER lines, `extracted_data`, `summary`, `telephony_data.{from_number, recording_url, call_type}`.
   The reply is immediate; processing finishes in `waitUntil`.
-- A call where the caller said nothing (failed or dropped; Vaani's `call_failed` is outbound-only) → empty transcript
-  → the call-back path (Telegram to designers when there's a caller ID).
-- `outbound-…` calls are ignored. Other events (`call_ended`, `user_picked_up_at`, transfers) are logged only.
-  A repeated `call_postprocessing` is processed once (the call id is checked first).
-- **To verify on the first real call:** that inbound `call_started` carries `phone_number` (the docs only show it on outbound).
-  The raw event is in `events`; if it's missing, fetch the number from Vaani's call-history API.
-- **No dependence on mid-call custom functions.** `/api/check-lead` is an optional extra. Don't enable Vaani's Cal.com
-  integration or a `schedule_callback` tool: both book specific slots on the call.
-- **Vaani's API has no SMS send**, so it can't text the Calendly link (see Calendly → delivery). WhatsApp is not used anywhere.
-- No cost field is documented → cost = minutes × `VAANI_INR_PER_MIN` + Gemini tokens × rate.
+- A call where the caller said nothing → empty transcript → the call-back path (Telegram to designers when there's a caller ID).
+- `call_type: outbound` calls are ignored. A repeated `completed` is processed once (the call id is checked first).
+- **To verify on the first real call:** that an inbound execution carries `telephony_data.from_number` as the caller. The raw payload is in `events` (source `bolna`).
+- **Inbound needs a number on Bolna** (buy one, or connect Twilio/Plivo/Exotel/SIP; Indian numbers need DLT/KYC), assigned to the Aangan agent.
+- **No dependence on mid-call tools.** `/api/check-lead` is an optional extra. Don't add Bolna's calendar or transfer tools: they book specific slots on the call.
+- **Bolna has no SMS send**, so it can't text the Calendly link (see Calendly → delivery). WhatsApp is not used anywhere.
+- Cost = minutes × `BOLNA_INR_PER_MIN` + Gemini tokens × rate.
 
 ### HubSpot (service key)
 - Auth: `HUBSPOT_SERVICE_KEY` as a Bearer token. No legacy private app.
@@ -108,7 +105,7 @@ Platform: **Vaani Voice** (app.vaanivoice.ai, docs at docs.vaanivoice.ai/guides/
 - Failures: `hubspot_error` on the lead + an `events` row → dashboard banner → **Retry failed syncs**.
 - Telegram is sent after the sync so it can link the record; if the sync fails, Telegram still goes out, marked.
 - **Activity on the record** (`activityPlan` / `syncActivity`), created once each (the `events` table remembers what exists, so
-  retries and Calendly updates never duplicate): a **Note** (Vaani's summary, why, next task, lead-page link), a **Call**
+  retries and Calendly updates never duplicate): a **Note** (Bolna's summary, why, next task, lead-page link), a **Call**
   (inbound, with the full transcript and the recording link in its body; `hs_call_recording_url` only takes direct audio files,
   so it isn't used) and a **Task**, all associated with the deal and contact (association IDs 214/202, 206/194, 216/204).
   An activity failure (for example a missing HubSpot scope) shows as `hubspot_error: activity: …` on the dashboard and is
@@ -152,7 +149,7 @@ Each `QUALIFIED` lead (and each `NEEDS_REVIEW` lead, for a human to send later) 
 type (a commercial one if configured) with `utm_source=aangan_ai_front_desk`, `utm_content=<lead id>` and the
 name/email prefilled. `consultation_status = link_ready`.
 
-**Delivery to the caller.** Vaani's API has no way to send a text, so these are the options:
+**Delivery to the caller.** Bolna's API has no way to send a text, so these are the options:
 
 | Option | Status |
 |---|---|
@@ -192,7 +189,7 @@ When webhooks are on (`POST /api/calendly-webhook`, events `invitee.created` + `
 
 | Trigger | To | Contains |
 |---|---|---|
-| `QUALIFIED` | designers group | **Next task**, Vaani's summary, full brief, booking link with a one-tap email button, HubSpot + lead-page links, and the **full transcript as an attached `.txt`** (a reply to the note) |
+| `QUALIFIED` | designers group | **Next task**, Bolna's summary, full brief, booking link with a one-tap email button, HubSpot + lead-page links, and the **full transcript as an attached `.txt`** (a reply to the note) |
 | `ESCALATE` | Nikhil | the same: next task (call back within 15 min), summary, transcript file |
 | Failed or dropped call **with caller ID** | designers group | 📞 CALL BACK + tap-to-call number, next task |
 | Failed call **without** caller ID | none | (dashboard + HubSpot "Needs review") |
@@ -208,21 +205,21 @@ rejects the formatting of a note, it is resent as plain text with the links writ
 escalated, consultation numbers, top decline reasons, median handoff time, **what the tool cost** (total, per call,
 per qualified lead), qualified pipeline value, and any price/slot flags or failed syncs. These are the numbers he used to pull by hand.
 
-**Lead page** (`/?lead=<id>`, open link, no passcode: it holds transcripts and full numbers, linked from every Telegram note and HubSpot Note): Vaani's
+**Lead page** (`/?lead=<id>`, open link, no passcode: it holds transcripts and full numbers, linked from every Telegram note and HubSpot Note): Bolna's
 summary, the next task, everything the AI captured, the full transcript, the links, and the audit timeline.
 
 ### Supabase
 - `leads`: one row per enquiry: transcript, extracted lead, status/reasons/notes/flags, cost and tokens,
   `notified_at`, HubSpot IDs/URL/sync state, Calendly link/status/start/end/event/invitee/cancel reason.
-- `events`: append-only raw Vaani and Calendly payloads, rules decisions, HubSpot failures and the Notes/Calls/Tasks
+- `events`: append-only raw Bolna and Calendly payloads, rules decisions, HubSpot failures and the Notes/Calls/Tasks
   created, Telegram messages, unmatched bookings. `unique (source, type, external_id)` makes webhook retries harmless.
 - RLS on with no policies: only the server's service-role key can read or write.
 
 ## Environment variables
 
-See `.env.example`. **Secrets** (never in the repo or in chat): `VAANI_WEBHOOK_SECRET`, `GEMINI_API_KEY`,
+See `.env.example`. **Secrets** (never in the repo or in chat): `BOLNA_WEBHOOK_SECRET`, `GEMINI_API_KEY`,
 `SUPABASE_SERVICE_ROLE_KEY`, `HUBSPOT_SERVICE_KEY`, `CALENDLY_TOKEN`, `CALENDLY_WEBHOOK_SIGNING_KEY`,
-`TELEGRAM_BOT_TOKEN`, `CHECK_LEAD_SECRET`, `CRON_SECRET`. `npm run secrets` generates `VAANI_WEBHOOK_SECRET`,
+`TELEGRAM_BOT_TOKEN`, `CHECK_LEAD_SECRET`, `CRON_SECRET`. `npm run secrets` generates `BOLNA_WEBHOOK_SECRET`,
 `CALENDLY_WEBHOOK_SIGNING_KEY`, `CHECK_LEAD_SECRET` and `CRON_SECRET`.
 **Not secret:** URLs, IDs, chat IDs, rates.
 
@@ -240,10 +237,9 @@ See `.env.example`. **Secrets** (never in the repo or in chat): `VAANI_WEBHOOK_S
    field on), put the token in `.env`, run `npm run calendly:setup`, and copy the event type URL into
    `CALENDLY_EVENT_URL_RESIDENTIAL` (and `_COMMERCIAL` if separate). *Optional, paid plans only:* run it again to create
    the webhook, then set `CALENDLY_WEBHOOKS_ENABLED=true`.
-7. **Vaani Voice:** paste `prompt/agent.md` into the agent (greeting "Hello, Aangan Studio. How can I help you today?",
-   extraction fields `name` and `preferred_time` with no defaults, no `schedule_callback` tool, no Cal.com integration),
-   attach the inbound number in Telephony, and in **Settings → Webhooks** add
-   `https://<app>/api/call-ended?key=<VAANI_WEBHOOK_SECRET from .env>`.
+7. **Bolna:** put `BOLNA_API_KEY`, `BOLNA_WEBHOOK_SECRET` and `PUBLIC_BASE_URL` in `.env`, run `npm run bolna:setup` (dry run), then
+   `npm run bolna:setup -- --apply`. Attach an inbound number to the agent in Bolna. In Bolna's Extractions tab add optional
+   extractions `name` and `preferred_time`. The webhook URL is set by the script.
 
 ## Run and test
 

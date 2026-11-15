@@ -1,4 +1,4 @@
-// Vaani mid-call custom function. The agent sends what it has heard so far;
+// Bolna mid-call custom function (optional). The agent sends what it has heard so far;
 // the rules (not the model) say what to do next. Returns only caller-safe text.
 import { secretOk } from '../lib/auth.js';
 import { normalize } from '../lib/extract.js';

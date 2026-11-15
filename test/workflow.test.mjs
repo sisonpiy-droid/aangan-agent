@@ -9,7 +9,7 @@ Object.assign(process.env, {
   HUBSPOT_SERVICE_KEY: 'k', HUBSPOT_PORTAL_ID: '123', HUBSPOT_PIPELINE_ID: 'p1',
   HUBSPOT_STAGE_QUALIFIED: 's-q', HUBSPOT_STAGE_REVIEW: 's-r', HUBSPOT_STAGE_BOOKED: 's-b', HUBSPOT_STAGE_DECLINED: 's-d',
   CALENDLY_EVENT_URL_RESIDENTIAL: 'https://calendly.com/aangan/consultation', CALENDLY_WEBHOOKS_ENABLED: 'false',
-  PUBLIC_BASE_URL: 'https://aangan.example', CRON_SECRET: 'cron-secret', VAANI_INR_PER_MIN: '5.58',
+  PUBLIC_BASE_URL: 'https://aangan.example', CRON_SECRET: 'cron-secret', BOLNA_INR_PER_MIN: '5.58',
 });
 
 const { processCall, syncAndNotify } = await import('../lib/pipeline.js');

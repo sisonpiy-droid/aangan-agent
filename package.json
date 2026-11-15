@@ -12,6 +12,7 @@
     "dev": "node --env-file-if-exists=.env scripts/dev.mjs",
     "hubspot:setup": "node --env-file-if-exists=.env scripts/hubspot-setup.mjs",
     "calendly:setup": "node --env-file-if-exists=.env scripts/calendly-setup.mjs",
+    "bolna:setup": "node --env-file-if-exists=.env scripts/bolna-setup.mjs",
     "secrets": "node scripts/gen-secrets.mjs",
     "import:enquiries": "node --env-file-if-exists=.env scripts/import-enquiries.mjs",
     "mark:signed": "node --env-file-if-exists=.env scripts/mark-signed.mjs"

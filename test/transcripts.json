@@ -1,5 +1,5 @@
 {
-  "_note": "September 2026 phone transcripts from the case material, reshaped as Vaani call.completed payloads. Front desk lines are AGENT. Phone numbers are placeholders.",
+  "_note": "September 2026 phone transcripts from the case material, reshaped as Bolna execution payloads. Front desk lines are AGENT. Phone numbers are placeholders.",
   "T01": { "id": "sim-T01", "direction": "INBOUND", "fromNumber": "+919000000001", "createdAt": "2026-09-02T10:23:00+05:30", "durationSec": 252, "transcript": [
     { "role": "AGENT", "text": "Good morning, Aangan Studio." },
     { "role": "CALLER", "text": "Hi, I'm Priya. I got your number from a friend — Shruti Joshi. She had her flat done by you in Aundh." },

@@ -4,7 +4,7 @@
 create table if not exists public.leads (
   id                     bigint generated always as identity primary key,
   created_at             timestamptz not null default now(),
-  call_ids               text[] not null default '{}',  -- Vaani call ids
+  call_ids               text[] not null default '{}',  -- Bolna call ids
   phone                  text,                           -- E.164 caller ID, null if withheld
   call_started_at        timestamptz not null,
   duration_sec           int not null default 0,
@@ -44,12 +44,12 @@ create index if not exists leads_call_ids      on public.leads using gin (call_i
 create index if not exists leads_sync_failed   on public.leads (call_started_at desc) where hubspot_error is not null;
 create index if not exists leads_invitee       on public.leads (calendly_invitee_id) where calendly_invitee_id is not null;
 
--- Append-only: raw Vaani / Calendly webhooks, rules decisions, HubSpot failures, Telegram messages.
+-- Append-only: raw Bolna / Calendly webhooks, rules decisions, HubSpot failures, Telegram messages.
 -- The unique key makes webhook retries harmless.
 create table if not exists public.events (
   id           bigint generated always as identity primary key,
   created_at   timestamptz not null default now(),
-  source       text not null,            -- vaani | calendly | rules | hubspot | telegram
+  source       text not null,            -- bolna | calendly | rules | hubspot | telegram
   type         text not null,            -- call.completed, invitee.created, decided, sync_failed, sent, unmatched…
   external_id  text,                     -- call id / invitee URI / chat:message id
   lead_id      bigint references public.leads(id) on delete set null,

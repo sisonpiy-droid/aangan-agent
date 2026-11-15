@@ -43,7 +43,7 @@ const PROPS = {
     text('aangan_preferred_slot', 'Preferred consultation time'),
     text('aangan_ai_notes', 'AI notes', { fieldType: 'textarea' }),
     text('aangan_agent_flags', 'Agent check flags'),
-    text('aangan_call_ids', 'Vaani call IDs'),
+    text('aangan_call_ids', 'Bolna call IDs'),
     text('aangan_recording_url', 'Call recording URL'),
     text('aangan_calendly_booking_url', 'Calendly booking link'),
     text('aangan_consultation_status', 'Consultation status (Calendly)'),
