@@ -1,0 +1,30 @@
+functionsDirectory = "C:\\Users\\sison\\Desktop\\coding\\aangan-agent\\netlify\\functions"
+functionsDirectoryOrigin = "config-v1"
+plugins = []
+headers = []
+redirects = []
+
+[build]
+publish = "C:\\Users\\sison\\Desktop\\coding\\aangan-agent\\public"
+publishOrigin = "config"
+functions = "C:\\Users\\sison\\Desktop\\coding\\aangan-agent\\netlify\\functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[functions]
+
+[functions."*"]
+included_files = ["prompt/**"]
+node_bundler = "esbuild"
