@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseStream, cleanSplit, verdict, scorecard } from '../lib/qa.js';
+import { parseStream, cleanSplit, verdict, scorecard, decide } from '../lib/qa.js';
 
 const L = parseStream(`[10:00:00] Hi, I want to know about hair fall.
-[10:01:30] Hello, welcome to Traya.
+[10:01:30] Hello, welcome to Kesh.
 [10:01:35] Is this your first time with us?
 [10:01:40] Yes.
 [10:01:45] Okay, thank you for coming in.`);
@@ -22,7 +22,7 @@ test('scalp test is required for new and repeat, not for unclear', () => {
   assert.equal(verdict(L, A).scalp_test, 'fail');
   assert.equal(verdict(L, { ...A, customer_type: 'repeat' }).scalp_test, 'fail');
   assert.equal(verdict(L, { ...A, customer_type: 'unclear' }).scalp_test, 'na');
-  assert.equal(verdict(L, { ...A, scalp_test_quote: 'Hello, welcome to Traya.' }).scalp_test, 'pass');
+  assert.equal(verdict(L, { ...A, scalp_test_quote: 'Hello, welcome to Kesh.' }).scalp_test, 'pass');
 });
 test('tone fails only on a verified rude line', () => {
   assert.equal(verdict(L, A).tone, 'pass');
@@ -38,7 +38,16 @@ test('the split must tile the stream exactly', () => {
   assert.equal(cleanSplit([{ start: 0, end: 1 }, { start: 3, end: 4 }], 5).at(-1).unsplit, true); // a gap is never silently dropped
 });
 test('scorecard ranks the most-failed standard first and carries verbatims', () => {
-  const card = scorecard([{ id: 'a', verdict: verdict(L, A) }, { id: 'b', verdict: verdict(L, { ...A, scalp_test_quote: 'Hello, welcome to Traya.' }) }]);
+  const card = scorecard([{ id: 'a', verdict: verdict(L, A) }, { id: 'b', verdict: verdict(L, { ...A, scalp_test_quote: 'Hello, welcome to Kesh.' }) }]);
   assert.equal(card.standards[0].failed >= card.standards.at(-1).failed, true);
   assert.ok(card.standards.find(s => s.key === 'wait').verbatims[0].text.includes('90s'));
+});
+
+test('decisions come from verdicts: tone first, then missed scalp test, then coaching, else all good', () => {
+  const good = verdict(L, { ...A, scalp_test_quote: 'Hello, welcome to Kesh.' });
+  assert.equal(decide({ ...good, wait: 'pass', wait_sec: 5 }).decision, 'ALL_GOOD');
+  assert.equal(decide({ ...good, wait: 'pass', tone: 'fail' }).decision, 'MANAGER_REVIEW');
+  assert.equal(decide({ ...good, wait: 'pass', scalp_test: 'fail', attended: 'fail' }).decision, 'CALL_BACK');
+  assert.equal(decide({ ...good, wait: 'fail' }).decision, 'COACH');
+  assert.deepEqual(decide({ ...good, wait: 'fail', wait_sec: 90 }).why, ['waited 90s']);
 });

@@ -1,5 +1,5 @@
 {
- "_note": "SYNTHETIC. Answer key generated together with raw-transcript.txt (not Traya data). lines[] gives the true speaker and interaction of every line.",
+ "_note": "SYNTHETIC. Answer key generated together with raw-transcript.txt (not real store data). lines[] gives the true speaker and interaction of every line.",
  "interactions": [
   {
    "id": "I01",

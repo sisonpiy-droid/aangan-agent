@@ -1,21 +1,23 @@
 // npm run qa: raw recording -> split -> audit -> scorecard, then checks it against the manual-audit answer key.
 // Writes public/qa-result.json, which the /qa.html page shows. (Synthetic demo data, see data/qa/.)
 import { readFileSync, writeFileSync } from 'node:fs';
-import { parseStream, splitStream, auditOne, verdict, scorecard } from '../lib/qa.js';
+import { parseStream, splitStream, auditOne, verdict, scorecard, decide } from '../lib/qa.js';
 
 const rd = p => readFileSync(new URL(p, import.meta.url), 'utf8');
 const lines = parseStream(rd('../data/qa/raw-transcript.txt'));
 const key = JSON.parse(rd('../data/qa/manual-audit.json'));
+const roster = JSON.parse(rd('../data/qa/roster.json')).shifts;
+const whoWas = ts => roster.find(s => ts >= s.from && ts < s.to)?.name ?? null; // from the shift roster, not from the audio
 
 const blocks = await splitStream(lines);
 const pool = async (xs, n, f) => { const out = new Array(xs.length); let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < xs.length) { const k = i++; out[k] = await f(xs[k], k); } })); return out; };
 
 const items = await pool(blocks, 5, async (b, k) => {
   const ls = lines.slice(b.start, b.end + 1);
-  const base = { id: `P${String(k + 1).padStart(2, '0')}`, start: b.start, end: b.end, phone_call: b.is_phone_call, lines: ls.map(l => ({ ts: l.ts, text: l.text })) };
+  const base = { id: `P${String(k + 1).padStart(2, '0')}`, start: b.start, end: b.end, phone_call: b.is_phone_call, receptionist: whoWas(ls[0].ts), lines: ls.map(l => ({ ts: l.ts, text: l.text })) };
   if (b.is_phone_call) return base;
   const v = verdict(ls, await auditOne(ls));
-  return { ...base, verdict: v };
+  return { ...base, verdict: v, ...decide(v) };
 });
 
 const audited = items.filter(i => !i.phone_call && i.verdict);
@@ -40,13 +42,13 @@ for (const it of audited) {
 }
 const pct = ([a, b]) => (b ? +((a / b) * 100).toFixed(1) : null);
 const agreement = {
-  note: 'Answer key is synthetic, generated with the recording (scripts/qa-generate.mjs). It shows the pipeline works; it is not a claim about Traya data.',
+  note: 'Answer key is synthetic, generated with the recording (scripts/qa-generate.mjs). It shows the pipeline works; it is not a claim about real store data.',
   conversations: audited.length,
   interactions_split: { correct: splitOk, of: key.interactions.length },
   phone_calls_set_aside: { correct: phoneOk, of: items.length },
   speaker_labels: pct([spkOk, spkAll]),
   verdicts: Object.fromEntries(Object.entries(m).map(([k, v]) => [k, { agree: v[0], of: v[1], pct: pct(v) }])),
 };
-const out = { generated: new Date().toISOString(), model: process.env.GEMINI_MODEL || 'gemini-3.6-flash', scorecard: card, agreement, interactions: items };
+const out = { roster, generated: new Date().toISOString(), model: process.env.GEMINI_MODEL || 'gemini-3.6-flash', scorecard: card, agreement, interactions: items };
 writeFileSync(new URL('../public/qa-result.json', import.meta.url), JSON.stringify(out));
 console.log(JSON.stringify({ scorecard: card.standards.map(s => [s.key, s.failed + '/' + s.checked]), agreement }, null, 1));

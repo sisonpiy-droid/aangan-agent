@@ -8,42 +8,42 @@
 [10:11:11] No, first time. Hair fall has been bad since the summer.
 [10:11:16] The best first step is our scalp test. It takes ten minutes and tells us your hair stage. Shall I book it now?
 [10:11:20] Okay, I will do the test now.
-[10:12:44] Traya store, good evening. Yes, the courier was sent yesterday.
+[10:12:44] Kesh store, good evening. Yes, the courier was sent yesterday.
 [10:12:50] It should reach you in two days. Anything else? Thank you.
 [10:14:48] Hi, I want to know about your hair treatment.
-[10:14:53] Hello, welcome to Traya.
+[10:14:53] Hello, welcome to Kesh.
 [10:15:04] Have you taken any hair treatment before?
-[10:15:09] Not with Traya. I tried oils and shampoos but nothing helped.
+[10:15:09] Not with Kesh. I tried oils and shampoos but nothing helped.
 [10:15:18] Don't waste my time, I'm busy. Ask somebody else.
 [10:15:24] The best first step is our scalp test. It takes ten minutes and tells us your hair stage. Shall I book it now?
 [10:15:29] Alright, thank you.
 [10:17:03] Hi, I want to know about your hair treatment.
-[10:17:35] Hello, welcome to Traya.
+[10:17:35] Hello, welcome to Kesh.
 [10:17:45] May I know what hair problem you are facing?
-[10:17:49] Not with Traya. I tried oils and shampoos but nothing helped.
+[10:17:49] Not with Kesh. I tried oils and shampoos but nothing helped.
 [10:18:00] Alright, the coach number is printed on the box if you need it.
 [10:18:12] Alright, thank you.
 [10:19:56] Hi, I'm here for my follow-up. I started the kit three months ago.
-[10:20:03] Good afternoon, welcome to Traya.
+[10:20:03] Good afternoon, welcome to Kesh.
 [10:20:12] Since it has been a while, please take your repeat scalp test today so the coach can see your progress.
 [10:20:16] Alright, thank you.
-[10:21:04] Traya store, good evening. Yes, the courier was sent yesterday.
+[10:21:04] Kesh store, good evening. Yes, the courier was sent yesterday.
 [10:21:13] It should reach you in two days. Anything else? Thank you.
-[10:21:39] I'm losing a lot of hair these days, is this the Traya store?
+[10:21:39] I'm losing a lot of hair these days, is this the Kesh store?
 [10:22:15] Hi, welcome, please come in.
 [10:22:19] Have you taken any hair treatment before?
-[10:22:28] Not with Traya. I tried oils and shampoos but nothing helped.
+[10:22:28] Not with Kesh. I tried oils and shampoos but nothing helped.
 [10:22:36] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
 [10:22:47] Alright, thank you.
 [10:24:26] Hi, I'm here for my follow-up. I started the kit three months ago.
-[10:26:35] Good afternoon, welcome to Traya.
+[10:26:35] Good afternoon, welcome to Kesh.
 [10:26:40] Let us do your repeat scalp test now, then the doctor can adjust your plan.
 [10:26:47] Alright, thank you.
-[10:28:08] Hello, Traya store. Yes madam, I am the receptionist.
+[10:28:08] Hello, Kesh store. Yes madam, I am the receptionist.
 [10:28:12] Your appointment is at four o clock today, yes.
 [10:28:18] Please come ten minutes early. Thank you, bye.
 [10:29:16] Hi, I've been using the medicines for two months, wanted to check how it is going.
-[10:29:33] Good afternoon, welcome to Traya.
+[10:29:33] Good afternoon, welcome to Kesh.
 [10:29:44] Let us do your repeat scalp test now, then the doctor can adjust your plan.
 [10:29:55] Alright, thank you.
 [10:31:11] Hi, I want to know about your hair treatment.
@@ -51,16 +51,16 @@
 [10:31:51] The best first step is our scalp test. It takes ten minutes and tells us your hair stage. Shall I book it now?
 [10:32:02] Yes please, let us do it.
 [10:32:57] Hi, I've been using the medicines for two months, wanted to check how it is going.
-[10:33:39] Hello, welcome to Traya.
+[10:33:39] Hello, welcome to Kesh.
 [10:33:44] I already told you, read the board. Why are you asking me again?
 [10:33:53] Since it has been a while, please take your repeat scalp test today so the coach can see your progress.
 [10:33:59] Alright, thank you.
 [10:35:55] Hello, I was here in August, I came to show my progress.
-[10:38:25] Hello, welcome to Traya.
+[10:38:25] Hello, welcome to Kesh.
 [10:38:31] Since it has been a while, please take your repeat scalp test today so the coach can see your progress.
 [10:38:37] Alright, thank you.
-[10:40:50] I'm losing a lot of hair these days, is this the Traya store?
-[10:41:29] Good afternoon, welcome to Traya.
+[10:40:50] I'm losing a lot of hair these days, is this the Kesh store?
+[10:41:29] Good afternoon, welcome to Kesh.
 [10:41:33] Is this your first time with us?
 [10:41:40] First time. My hair is thinning at the front and it worries me.
 [10:41:50] Okay, noted. Thank you for coming in.
@@ -71,30 +71,30 @@
 [10:43:30] First time. My hair is thinning at the front and it worries me.
 [10:43:36] The best first step is our scalp test. It takes ten minutes and tells us your hair stage. Shall I book it now?
 [10:43:44] Yes please, let us do it.
-[10:44:34] Hello, Traya store. Yes madam, I am the receptionist.
+[10:44:34] Hello, Kesh store. Yes madam, I am the receptionist.
 [10:44:41] Your appointment is at four o clock today, yes.
 [10:44:50] Please come ten minutes early. Thank you, bye.
 [10:46:53] Hello, I was here in August, I came to show my progress.
 [10:48:53] Hi, welcome, please come in.
 [10:49:03] Okay, noted. Thank you for coming in.
 [10:49:10] Sure, let me think about it.
-[10:50:59] Hello, Traya. Yes sir, the coach will call you back.
+[10:50:59] Hello, Kesh. Yes sir, the coach will call you back.
 [10:51:08] No, I cannot say that on the phone, please visit the store.
 [10:51:13] Okay, thank you, bye.
 [10:52:36] Hi, I've been using the medicines for two months, wanted to check how it is going.
-[10:53:10] Good afternoon, welcome to Traya.
+[10:53:10] Good afternoon, welcome to Kesh.
 [10:53:15] You are due for the repeat scalp test. It takes ten minutes, shall we do it now?
 [10:53:20] Okay, I will do the test now.
 [10:55:20] Hi, I saw your board outside. What is this about?
-[10:55:45] Hello, welcome to Traya.
+[10:55:45] Hello, welcome to Kesh.
 [10:55:57] Have you taken any hair treatment before?
 [10:56:09] First time. My hair is thinning at the front and it worries me.
 [10:56:15] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
 [10:56:23] Okay, I will do the test now.
 [10:57:37] Hello, my friend told me you treat hair fall. Can I ask something?
-[10:57:48] Hello, welcome to Traya.
+[10:57:48] Hello, welcome to Kesh.
 [10:57:55] Have you taken any hair treatment before?
-[10:58:06] Not with Traya. I tried oils and shampoos but nothing helped.
+[10:58:06] Not with Kesh. I tried oils and shampoos but nothing helped.
 [10:58:15] Everyone asks the same silly thing. Just look at the website.
 [10:58:22] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
 [10:58:32] Alright, thank you.
@@ -105,19 +105,19 @@
 [11:01:59] Fine, the details are on our website whenever you want to read them.
 [11:02:06] Sure, let me think about it.
 [11:03:42] Hi, I saw your board outside. What is this about?
-[11:04:24] Good afternoon, welcome to Traya.
+[11:04:24] Good afternoon, welcome to Kesh.
 [11:04:28] Have you taken any hair treatment before?
 [11:04:38] First time. My hair is thinning at the front and it worries me.
 [11:04:46] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
 [11:04:50] Okay, I will do the test now.
 [11:05:24] Hi, I want to know about your hair treatment.
-[11:05:59] Good afternoon, welcome to Traya.
+[11:05:59] Good afternoon, welcome to Kesh.
 [11:06:05] Have you taken any hair treatment before?
 [11:06:11] First time. My hair is thinning at the front and it worries me.
 [11:06:21] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
 [11:06:25] Okay, I will do the test now.
 [11:07:34] Hi, I saw your board outside. What is this about?
-[11:08:14] Good afternoon, welcome to Traya.
+[11:08:14] Good afternoon, welcome to Kesh.
 [11:08:26] Have you taken any hair treatment before?
 [11:08:38] First time. My hair is thinning at the front and it worries me.
 [11:08:47] I have no time for this, come back later.
@@ -137,14 +137,14 @@
 [11:18:09] No, first time. Hair fall has been bad since the summer.
 [11:18:19] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
 [11:18:26] Yes please, let us do it.
-[11:20:44] I'm losing a lot of hair these days, is this the Traya store?
-[11:21:06] Hello, welcome to Traya.
+[11:20:44] I'm losing a lot of hair these days, is this the Kesh store?
+[11:21:06] Hello, welcome to Kesh.
 [11:21:17] Is this your first time with us?
-[11:21:26] Not with Traya. I tried oils and shampoos but nothing helped.
+[11:21:26] Not with Kesh. I tried oils and shampoos but nothing helped.
 [11:21:36] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
 [11:21:44] Alright, thank you.
-[11:22:16] I'm losing a lot of hair these days, is this the Traya store?
-[11:23:54] Hello, welcome to Traya.
+[11:22:16] I'm losing a lot of hair these days, is this the Kesh store?
+[11:23:54] Hello, welcome to Kesh.
 [11:24:04] Is this your first time with us?
 [11:24:14] No, first time. Hair fall has been bad since the summer.
 [11:24:20] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
@@ -163,7 +163,7 @@
 [11:34:52] Hi, welcome, please come in.
 [11:34:59] Okay, noted. Thank you for coming in.
 [11:35:06] Okay, thanks.
-[11:35:46] I'm losing a lot of hair these days, is this the Traya store?
+[11:35:46] I'm losing a lot of hair these days, is this the Kesh store?
 [11:36:25] Hi, welcome, please come in.
 [11:36:32] Alright, the coach number is printed on the box if you need it.
 [11:36:42] Sure, let me think about it.
@@ -174,30 +174,30 @@
 [11:37:59] I already told you, read the board. Why are you asking me again?
 [11:38:09] Alright, the coach number is printed on the box if you need it.
 [11:38:18] Alright, thank you.
-[11:40:24] I'm losing a lot of hair these days, is this the Traya store?
+[11:40:24] I'm losing a lot of hair these days, is this the Kesh store?
 [11:40:25] Hi, welcome, please come in.
 [11:40:37] Alright, the coach number is printed on the box if you need it.
 [11:40:49] Alright, thank you.
-[11:42:11] I'm losing a lot of hair these days, is this the Traya store?
+[11:42:11] I'm losing a lot of hair these days, is this the Kesh store?
 [11:42:17] Hi, welcome, please come in.
 [11:42:28] Have you taken any hair treatment before?
-[11:42:39] Not with Traya. I tried oils and shampoos but nothing helped.
+[11:42:39] Not with Kesh. I tried oils and shampoos but nothing helped.
 [11:42:46] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
 [11:42:58] Alright, thank you.
 [11:44:38] Hi, I've been using the medicines for two months, wanted to check how it is going.
-[11:44:50] Good afternoon, welcome to Traya.
+[11:44:50] Good afternoon, welcome to Kesh.
 [11:44:56] Since it has been a while, please take your repeat scalp test today so the coach can see your progress.
 [11:45:07] Alright, thank you.
 [11:46:39] Hi, I'm here for my follow-up. I started the kit three months ago.
-[11:47:04] Hello, welcome to Traya.
+[11:47:04] Hello, welcome to Kesh.
 [11:47:10] Let us do your repeat scalp test now, then the doctor can adjust your plan.
 [11:47:14] Yes please, let us do it.
 [11:47:45] Hi, I want to know about your hair treatment.
-[11:50:17] Good afternoon, welcome to Traya.
+[11:50:17] Good afternoon, welcome to Kesh.
 [11:50:23] Everyone asks the same silly thing. Just look at the website.
 [11:50:28] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
 [11:50:33] Alright, thank you.
-[11:52:35] Hello, Traya store. Yes madam, I am the receptionist.
+[11:52:35] Hello, Kesh store. Yes madam, I am the receptionist.
 [11:52:39] Your appointment is at four o clock today, yes.
 [11:52:43] Please come ten minutes early. Thank you, bye.
 [11:54:41] Hi, I want to know about your hair treatment.
@@ -205,15 +205,15 @@
 [11:55:27] Sure, you can pick the products up at the counter.
 [11:55:33] Okay, thanks.
 [11:57:05] Hi, I saw your board outside. What is this about?
-[11:57:25] Hello, welcome to Traya.
+[11:57:25] Hello, welcome to Kesh.
 [11:57:31] Sure, you can pick the products up at the counter.
 [11:57:38] Sure, let me think about it.
 [11:58:33] Hi, I saw your board outside. What is this about?
-[11:58:37] Good afternoon, welcome to Traya.
+[11:58:37] Good afternoon, welcome to Kesh.
 [11:58:48] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
 [11:58:55] Okay, I will do the test now.
 [12:01:00] Hello, my friend told me you treat hair fall. Can I ask something?
-[12:02:42] Hello, welcome to Traya.
+[12:02:42] Hello, welcome to Kesh.
 [12:02:51] Have you taken any hair treatment before?
 [12:02:55] First time. My hair is thinning at the front and it worries me.
 [12:03:05] Fine, the details are on our website whenever you want to read them.

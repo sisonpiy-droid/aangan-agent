@@ -3,93 +3,181 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reception QA · Aangan</title>
+<title>Store Reception QA · Aangan</title>
 <style>
-  :root { color-scheme: light; --bg:#faf6f0; --card:#fffdf9; --ink:#2a2118; --muted:#7a6e60; --line:#eadfd0; --soft:#f4ece1; --accent:#b5532f; --good:#3f7a4f; --bad:#a8402c; --warn:#a8741a; --serif:"Iowan Old Style","Palatino Linotype",Georgia,serif; }
+  :root { color-scheme: light; --bg:#faf6f0; --card:#fffdf9; --ink:#2a2118; --muted:#7a6e60; --line:#eadfd0; --soft:#f4ece1; --accent:#b5532f; --good:#3f7a4f; --bad:#a8402c; --warn:#a8741a; --alert:#6b4aa0; --serif:"Iowan Old Style","Palatino Linotype",Georgia,serif; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
-  main { max-width:1080px; margin:0 auto; padding:24px 16px 56px; }
+  main { max-width:1180px; margin:0 auto; padding:24px 16px 56px; }
   a { color:var(--accent); }
   code { background:var(--soft); padding:0 5px; border-radius:5px; font-size:12.5px; }
-  td { vertical-align:top; }
   h1 { font:600 26px/1.15 var(--serif); margin:6px 0 4px; }
-  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:28px 0 10px; font-weight:600; }
-  .sub { color:var(--muted); margin:0 0 14px; max-width:46em; }
-  .note { background:#fff6e3; border:1px solid #e8cf94; color:#6d4d0c; border-radius:12px; padding:10px 14px; font-size:13.5px; }
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:26px 0 10px; font-weight:600; }
+  .sub { color:var(--muted); margin:0 0 14px; max-width:48em; }
+  .note { background:#fff6e3; border:1px solid #e8cf94; color:#6d4d0c; border-radius:12px; padding:10px 14px; font-size:13.5px; margin:0 0 16px; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 18px; }
-  .grid { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
-  .big { font:600 34px/1 var(--serif); }
-  .bar { height:8px; background:var(--soft); border-radius:99px; overflow:hidden; margin:8px 0 10px; }
-  .bar i { display:block; height:100%; background:var(--good); }
-  .bar.low i { background:var(--bad); }
+  .tabs { display:inline-flex; gap:2px; background:var(--soft); border-radius:999px; padding:4px; margin:6px 0 18px; flex-wrap:wrap; }
+  .tabs button { font:inherit; border:0; background:none; padding:6px 16px; border-radius:999px; color:var(--muted); cursor:pointer; }
+  .tabs button[aria-selected=true] { background:var(--card); color:var(--ink); font-weight:600; box-shadow:0 1px 3px rgba(0,0,0,.1); }
+  .kpis { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin-bottom:6px; }
+  .kpi .l { font-size:11.5px; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); }
+  .kpi .v { font:600 32px/1.1 var(--serif); margin:4px 0 2px; }
+  .kpi.hot .v { color:var(--accent); }
   .small { color:var(--muted); font-size:13px; }
-  blockquote { margin:8px 0 0; padding:6px 10px; border-left:3px solid var(--accent); background:var(--soft); border-radius:0 8px 8px 0; font-size:13.5px; }
+  .board { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(255px,1fr)); align-items:start; }
+  .col { background:var(--soft); border-radius:16px; padding:12px; border:1px solid var(--line); }
+  .col h3 { font:600 17px var(--serif); margin:0; display:flex; justify-content:space-between; align-items:center; }
+  .col h3 span { font:700 12px system-ui; background:var(--card); border-radius:99px; padding:1px 9px; }
+  .col p.s { margin:2px 0 10px; font-size:12.5px; color:var(--muted); }
+  .col.MANAGER_REVIEW { border-color:#d9b7ae; } .col.MANAGER_REVIEW h3 { color:var(--bad); }
+  .col.CALL_BACK { border-color:#e0c9a1; } .col.CALL_BACK h3 { color:var(--warn); }
+  .col.COACH h3 { color:var(--alert); } .col.ALL_GOOD h3 { color:var(--good); }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin-bottom:8px; }
+  .item .top { display:flex; justify-content:space-between; gap:8px; font-size:12.5px; color:var(--muted); }
+  .item .ask { margin:3px 0 6px; font-weight:600; font-size:14px; }
+  .next { font-size:13px; background:var(--soft); border-radius:8px; padding:6px 9px; margin-top:7px; }
+  blockquote { margin:6px 0 0; padding:5px 9px; border-left:3px solid var(--accent); background:var(--soft); border-radius:0 8px 8px 0; font-size:13px; }
   blockquote small { display:block; color:var(--muted); }
-  table { width:100%; border-collapse:collapse; font-size:14px; }
-  td, th { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); }
+  .chip { display:inline-block; padding:1px 9px; border-radius:99px; font-size:12px; font-weight:700; margin:0 4px 3px 0; background:var(--soft); color:var(--muted); }
+  .chip.bad { background:#f7e0db; color:var(--bad); } .chip.new { background:#e5eefb; color:#2f5fa8; }
+  details summary { cursor:pointer; font-size:12.5px; color:var(--accent); margin-top:6px; }
+  .ln { font-size:13px; margin:3px 0; } .ln b { display:inline-block; width:22px; color:var(--muted); font-weight:700; } .ln.R b { color:var(--accent); }
+  .ts { color:var(--muted); font-size:11.5px; margin-right:6px; }
+  .bar { height:8px; background:var(--soft); border-radius:99px; overflow:hidden; margin:8px 0 8px; } .bar i { display:block; height:100%; background:var(--good); } .bar.low i { background:var(--bad); }
+  .grid { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); }
+  .big { font:600 32px/1 var(--serif); }
+  table { width:100%; border-collapse:collapse; font-size:14px; } td, th { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
   th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
-  .chip { display:inline-block; padding:1px 9px; border-radius:99px; font-size:12px; font-weight:700; margin-right:4px; background:var(--soft); }
-  .chip.pass { background:#e3f1e6; color:var(--good); } .chip.fail { background:#f7e0db; color:var(--bad); } .chip.na { color:var(--muted); }
-  details { border-bottom:1px solid var(--line); padding:8px 0; }
-  summary { cursor:pointer; }
-  .ln { font-size:13.5px; margin:3px 0; } .ln b { display:inline-block; width:28px; color:var(--muted); font-weight:600; } .ln.R b { color:var(--accent); }
-  .ts { color:var(--muted); font-size:12px; margin-right:6px; }
+  select { font:inherit; padding:6px 14px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--ink); }
   :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 </style>
 </head>
 <body>
 <main>
   <a href="/">← Aangan Call Desk</a>
-  <h1>Reception QA</h1>
-  <p class="sub">One unlabelled store recording in, a store scorecard out. The pipeline splits the stream into separate customer interactions, tells the receptionist from the customer, sets phone calls aside, then audits each in-store interaction. The model only reads; code decides every verdict, and a quote counts only if the receptionist said it word for word.</p>
-  <p class="note"><b>Demo on synthetic data.</b> This is a stand-in for Traya's reception recordings, with assumed standards (attended within 60 seconds, new customer asked what they need, scalp test pushed, no dismissive tone). It is not Traya data. The answer key was generated with the recording, so the agreement below shows the pipeline works, not how it would score on real audio.</p>
-  <h2>Same problem, already solved for Aangan</h2>
-  <p class="sub">I built the Aangan AI front desk for an interior design studio: every call comes in as a transcript, a model reads it, and written rules decide what happens. Traya's reception QA is the same job pointed at staff instead of leads, so most of this pipeline is the Aangan engine reused.</p>
-  <div class="card"><table>
-    <tr><th>What Traya needs</th><th>What I already built for Aangan</th></tr>
-    <tr><td>Turn a raw transcript into something structured</td><td>Gemini reads each call transcript into a fixed lead record, and <code>normalize()</code> forces every value into the shape the rules expect.</td></tr>
-    <tr><td>Judge against written standards</td><td><code>lib/rules.js</code> decides every status from the studio's written criteria. The model never decides, and a test enforces it. Here, code decides every verdict the same way.</td></tr>
-    <tr><td>Audit what the staff said</td><td><code>lib/scan.js</code> scans only the agent's lines for a quoted price or a promised slot and flags them for a human. Here the scan becomes wait time, attending, scalp test and tone.</td></tr>
-    <tr><td>Real verbatims as evidence</td><td>Every decline and review has a reason code, with the transcript one click away. Here a quote only counts if it appears word for word in the recording.</td></tr>
-    <tr><td>English and Hindi</td><td>The Aangan voice agent takes calls in both.</td></tr>
-    <tr><td>A scorecard for the owner</td><td>The founder dashboard counts decline reasons, review reasons and flags. This page counts failed standards with verbatims.</td></tr>
-    <tr><td>Proof it holds up</td><td>Aangan has 90 automated tests, and a real inbound call has run through it end to end.</td></tr>
-  </table>
-  <p class="small"><b>New for Traya:</b> splitting one continuous stream into separate interactions, telling receptionist from customer without labels, setting phone calls aside, and computing wait time from timestamps. <a href="/">See the Aangan front desk</a> · <a href="https://github.com/sisonpiy-droid/aangan-agent">Code</a></p></div>
+  <h1>Store reception QA</h1>
+  <p class="sub">A second build on the Aangan engine, to show it carries over. Aangan turns every phone enquiry into a decision. Here the same pattern runs on a hair-care store's reception desk: one raw recording is split into in-person enquiries, a rules engine decides what happens to each, and three people get their own view: the founder, the store manager and each receptionist.</p>
+  <p class="note"><b>Sample data.</b> The recording, the receptionists and the shift roster are synthetic, and the standards are my assumptions (attended within 60 seconds, a new customer is asked what they need, the scalp test is pushed, no dismissive tone). The answer key was generated with the recording, so the agreement shows the pipeline works, not how it would score on real audio.</p>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-t="founder">Founder</button>
+    <button role="tab" aria-selected="false" data-t="board">Store manager</button>
+    <button role="tab" aria-selected="false" data-t="recep">Receptionist</button>
+    <button role="tab" aria-selected="false" data-t="built">Built like Aangan</button>
+  </div>
   <div id="app"><p class="small">Loading…</p></div>
 </main>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const NAMES = { wait: 'Wait time', attended: 'New customer attended', scalp_test: 'Scalp test pushed', tone: 'Tone' };
-fetch('/qa-result.json').then(r => r.json()).then(d => {
-  const a = d.agreement, v = a.verdicts, n = d.scorecard.interactions;
-  const phone = d.interactions.filter(i => i.phone_call).length;
-  $('#app').innerHTML = `
-  <h2>Store scorecard · top reception problems</h2>
-  <div class="grid">${d.scorecard.standards.map(s => `<div class="card">
-    <div class="small">${esc(s.label)}</div>
-    <div class="big">${s.failed}<span class="small"> of ${s.checked} failed</span></div>
-    <div class="bar ${s.passRate < 80 ? 'low' : ''}"><i style="width:${s.passRate}%"></i></div>
-    <div class="small">${s.passRate}% pass</div>
-    ${s.verbatims.map(q => `<blockquote>“${esc(q.text)}”<small>${esc(q.interaction)}</small></blockquote>`).join('')}
-  </div>`).join('')}</div>
-  <p class="small" style="margin-top:10px">${n} in-store interactions audited, ${phone} phone calls set aside. Run ${esc(d.generated.slice(0, 10))} with ${esc(d.model)}.</p>
+const COLS = [
+  ['MANAGER_REVIEW', 'Manager review', 'A dismissive line was said. Listen and speak to them.'],
+  ['CALL_BACK', 'Call the customer back', 'Left without being offered the scalp test.'],
+  ['COACH', 'Coach the receptionist', 'A small miss: no question asked, or a long wait.'],
+  ['ALL_GOOD', 'All good', 'Met every reception standard.'],
+];
+const item = (i, showWho) => `<div class="item">
+  <div class="top"><span>${esc(i.id)} · ${i.lines[0].ts.slice(0, 5)}${showWho && i.receptionist ? ' · ' + esc(i.receptionist) : ''}</span><span class="chip ${i.verdict.customer_type === 'new' ? 'new' : ''}">${esc(i.verdict.customer_type === 'unclear' ? 'unclear' : i.verdict.customer_type + ' customer')}</span></div>
+  <div class="ask">${esc(i.verdict.evidence.ask || i.verdict.evidence.opening)}</div>
+  ${i.why.map(w => `<span class="chip bad">${esc(w)}</span>`).join('')}
+  ${i.verdict.evidence.rude[0] ? `<blockquote>“${esc(i.verdict.evidence.rude[0])}”<small>Receptionist</small></blockquote>` : ''}
+  <div class="next">${esc(i.next)}</div>
+  <details><summary>Recording (${i.lines.length} lines)</summary>${i.lines.map((l, j) => { const w = i.verdict.speakers?.[j]; return `<div class="ln ${w ?? ''}"><b>${w ?? '·'}</b><span class="ts">${l.ts}</span>${esc(l.text)}</div>`; }).join('')}</details>
+</div>`;
 
-  <h2>Agreement with the manual audit</h2>
-  <div class="card"><table>
-    <tr><th>Check</th><th>Result</th></tr>
+const render = {};
+let who = null;
+
+fetch('/qa-result.json').then(r => r.json()).then(d => {
+  const audited = d.interactions.filter(i => !i.phone_call), phone = d.interactions.filter(i => i.phone_call);
+  const by = k => audited.filter(i => i.decision === k);
+  const a = d.agreement, v = a.verdicts, sc = Object.fromEntries(d.scorecard.standards.map(s => [s.key, s]));
+  const names = [...new Set(audited.map(i => i.receptionist).filter(Boolean))];
+  const mineOf = n => audited.filter(i => i.receptionist === n);
+  const rate = (xs, k) => { const ap = xs.filter(i => i.verdict[k] !== 'na'); return ap.length ? Math.round(100 * ap.filter(i => i.verdict[k] === 'pass').length / ap.length) : 0; };
+  const avgWait = xs => (xs.length ? Math.round(xs.reduce((t, i) => t + (i.verdict.wait_sec ?? 0), 0) / xs.length) : 0);
+  const flags = xs => xs.filter(i => i.verdict.tone === 'fail').length;
+
+  render.founder = () => `
+  <div class="kpis">
+    <div class="card kpi"><div class="l">In-store enquiries</div><div class="v">${audited.length}</div><div class="small">${phone.length} phone calls set aside</div></div>
+    <div class="card kpi hot"><div class="l">Left without a scalp test</div><div class="v">${sc.scalp_test.failed}</div><div class="small">of ${sc.scalp_test.checked} customers: lost opportunities</div></div>
+    <div class="card kpi"><div class="l">Scalp test pushed</div><div class="v">${sc.scalp_test.passRate}%</div><div class="small">new and repeat customers</div></div>
+    <div class="card kpi"><div class="l">Average wait</div><div class="v">${avgWait(audited)}s</div><div class="small">${sc.wait.failed} waited over a minute</div></div>
+    <div class="card kpi"><div class="l">Tone flags</div><div class="v">${sc.tone.failed}</div><div class="small">dismissive lines, with quotes</div></div>
+  </div>
+  <h2>Top reception problems</h2>
+  <div class="grid">${d.scorecard.standards.map(s => `<div class="card"><div class="small">${esc(s.label)}</div><div class="big">${s.failed}<span class="small"> of ${s.checked} failed</span></div>
+    <div class="bar ${s.passRate < 80 ? 'low' : ''}"><i style="width:${s.passRate}%"></i></div><div class="small">${s.passRate}% pass</div>
+    ${s.verbatims.map(q => `<blockquote>“${esc(q.text)}”<small>${esc(q.interaction)}</small></blockquote>`).join('')}</div>`).join('')}</div>
+  <h2>By receptionist</h2>
+  <div class="card"><table><tr><th>Receptionist</th><th>Enquiries</th><th>Scalp test pushed</th><th>Avg wait</th><th>Tone flags</th></tr>
+    ${names.map(n => `<tr><td>${esc(n)}</td><td>${mineOf(n).length}</td><td>${rate(mineOf(n), 'scalp_test')}%</td><td>${avgWait(mineOf(n))}s</td><td>${flags(mineOf(n))}</td></tr>`).join('')}
+  </table></div>
+  <h2>How far to trust these numbers</h2>
+  <div class="card"><table><tr><th>Check against a manual audit</th><th>Result</th></tr>
     <tr><td>Raw stream split into separate interactions</td><td>${a.interactions_split.correct} of ${a.interactions_split.of} exactly right</td></tr>
     <tr><td>Phone calls told apart from in-store talk</td><td>${a.phone_calls_set_aside.correct} of ${a.phone_calls_set_aside.of} right</td></tr>
     <tr><td>Receptionist vs customer, line by line</td><td>${a.speaker_labels}% of lines</td></tr>
     ${Object.entries(NAMES).map(([k, l]) => `<tr><td>${l} verdict</td><td>${v[k].agree} of ${v[k].of} match (${v[k].pct}%)</td></tr>`).join('')}
-  </table><p class="small">Over ${a.conversations} in-store conversations. Where it disagrees, the model flagged a curt line (for example “Fine, the details are on our website”) that the answer key treats as acceptable.</p></div>
+  </table><p class="small">Over ${a.conversations} in-store conversations. Where it disagrees, the model flagged a curt line the answer key treats as acceptable. Run ${esc(d.generated.slice(0, 10))} with ${esc(d.model)}.</p></div>`;
 
-  <h2>Every interaction</h2>
-  <div class="card">${d.interactions.map(i => `<details><summary><b>${esc(i.id)}</b> · ${i.lines[0].ts} · ${i.phone_call ? '<span class="chip">Phone call, set aside</span>' :
-    `<span class="chip">${esc(i.verdict.customer_type)}</span>${Object.entries(NAMES).map(([k, l]) => `<span class="chip ${i.verdict[k]}">${l}: ${i.verdict[k]}</span>`).join('')}`}</summary>
-    ${i.lines.map((l, j) => { const w = i.verdict?.speakers?.[j]; return `<div class="ln ${w ?? ''}"><b>${w ?? '·'}</b><span class="ts">${l.ts}</span>${esc(l.text)}</div>`; }).join('')}
-    ${i.verdict?.wait_sec != null ? `<p class="small">Wait before the receptionist replied: ${i.verdict.wait_sec}s</p>` : ''}</details>`).join('')}</div>`;
+  render.board = () => `
+  <h2>What we decided from each enquiry</h2>
+  <div class="board">${COLS.map(([k, t, s]) => `<section class="col ${k}"><h3>${t}<span>${by(k).length}</span></h3><p class="s">${s}</p>${by(k).map(i => item(i, true)).join('') || '<p class="small">Nothing here.</p>'}</section>`).join('')}</div>
+  <h2>Phone calls set aside (${phone.length})</h2>
+  <div class="card small">Only the receptionist is heard, so these are not in-store enquiries and are not scored. ${phone.map(i => `<span class="chip">${esc(i.id)} · ${i.lines[0].ts.slice(0, 5)}</span>`).join('')}</div>`;
+
+  render.recep = () => {
+    if (!names.includes(who)) who = names[0];
+    const mine = mineOf(who), wins = mine.filter(i => i.decision === 'ALL_GOOD').length, follow = mine.filter(i => i.decision === 'CALL_BACK');
+    const tips = [...new Set(mine.filter(i => i.decision !== 'ALL_GOOD').flatMap(i => i.why).map(w => (w.startsWith('waited') ? 'waited' : w)))].map(w => ({
+      'dismissive tone': 'Keep your tone warm, even when a customer repeats a question.',
+      'scalp test not pushed': 'Offer the scalp test to every new and repeat customer before they leave.',
+      'new customer not asked what they need': 'Ask a new customer what they need before anything else.',
+      waited: 'Acknowledge each customer within a minute, even if you are busy.',
+    }[w] ?? null)).filter(Boolean);
+    const shift = (d.roster ?? []).find(r => r.name === who);
+    return `<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px"><label for="who" class="small">Receptionist</label>
+      <select id="who">${names.map(n => `<option${n === who ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select>
+      <span class="small">${shift ? `Shift ${shift.from.slice(0, 5)}–${shift.to.slice(0, 5)}. ` : ''}You only see your own interactions.</span></div>
+    <div class="kpis">
+      <div class="card kpi"><div class="l">Customers you helped</div><div class="v">${mine.length}</div><div class="small">${wins} met every standard</div></div>
+      <div class="card kpi"><div class="l">Scalp test pushed</div><div class="v">${rate(mine, 'scalp_test')}%</div><div class="small">store average ${rate(audited, 'scalp_test')}%</div></div>
+      <div class="card kpi"><div class="l">Your average wait</div><div class="v">${avgWait(mine)}s</div><div class="small">store average ${avgWait(audited)}s · target 60s</div></div>
+      <div class="card kpi"><div class="l">Tone flags</div><div class="v">${flags(mine)}</div><div class="small">goal: none</div></div>
+    </div>
+    <h2>Work on this next</h2>
+    <div class="card">${tips.length ? '<ul style="margin:0;padding-left:18px">' + tips.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul>' : 'Nothing to fix. Every interaction met the standards.'}</div>
+    <h2>Tell the hair coach (${follow.length})</h2>
+    <div class="card small">Customers who left without being offered the scalp test. The coach will call them.${follow.map(i => `<div class="item"><div class="top"><span>${esc(i.id)} · ${i.lines[0].ts.slice(0, 5)}</span><span class="chip">${esc(i.verdict.customer_type)} customer</span></div><div class="ask">${esc(i.verdict.evidence.ask || i.verdict.evidence.opening)}</div></div>`).join('') || ' None.'}</div>
+    <h2>Your interactions</h2>
+    <div class="board" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">${mine.map(i => item(i, false)).join('')}</div>`;
+  };
+
+  render.built = () => `
+  <h2>Same engine, a different desk</h2>
+  <p class="sub">I built the Aangan AI front desk for an interior design studio: every call comes in as a transcript, a model reads it, and written rules decide what happens. This page is the same job pointed at the people at a store desk instead of at the leads.</p>
+  <div class="card"><table>
+    <tr><th>Aangan (interior design studio)</th><th>Store reception QA</th></tr>
+    <tr><td>A phone enquiry comes in as a transcript</td><td>An in-store enquiry comes in as one raw recording, split into separate interactions</td></tr>
+    <tr><td>Gemini reads it into a fixed lead record; <code>normalize()</code> forces the shape</td><td>Gemini labels receptionist and customer and quotes the evidence; code forces the shape</td></tr>
+    <tr><td><code>lib/rules.js</code> decides: Qualified, Needs review, Declined, Escalate. The model never decides, and a test enforces it</td><td><code>decide()</code> decides: Manager review, Call back, Coach, All good, from the verdicts only</td></tr>
+    <tr><td><code>lib/scan.js</code> scans only the agent's lines for a quoted price or a promised slot</td><td>Scans only the receptionist's lines for wait, attending, scalp test and tone</td></tr>
+    <tr><td>Every decline has a reason code and the transcript one click away</td><td>Every decision has its reasons and the recording one click away; a quote counts only if said word for word</td></tr>
+    <tr><td>Founder dashboard, and a board for the sales and design team</td><td>Founder view, a board for the store manager, and a view for each receptionist</td></tr>
+    <tr><td>English and Hindi calls; 90 automated tests; a real call run end to end</td><td>Same engine, with new tests for the split, the verdicts and the decisions</td></tr>
+  </table><p class="small"><b>New here:</b> splitting one continuous stream into separate interactions, telling receptionist from customer without labels, setting phone calls aside, and computing wait time from timestamps. <a href="/">See the Aangan front desk</a> · <a href="https://github.com/sisonpiy-droid/aangan-agent">Code</a></p></div>`;
+
+  const show = t => {
+    $('#app').innerHTML = render[t]();
+    document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
+    history.replaceState(null, '', '#' + t);
+    const sel = $('#who'); if (sel) sel.onchange = () => { who = sel.value; show('recep'); };
+  };
+  document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => show(b.dataset.t));
+  show(render[location.hash.slice(1)] ? location.hash.slice(1) : 'founder');
 }).catch(() => { $('#app').innerHTML = '<p class="small">No result yet. Run npm run qa.</p>'; });
 </script>
 </body>

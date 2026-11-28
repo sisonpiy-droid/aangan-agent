@@ -1,0 +1,8 @@
+{
+  "_note": "SYNTHETIC shift roster (made-up names). Real stores have a roster; the recording does not say who is at the desk.",
+  "shifts": [
+    { "name": "Asha", "from": "10:00:00", "to": "10:50:00" },
+    { "name": "Rohan", "from": "10:50:00", "to": "11:30:00" },
+    { "name": "Meera", "from": "11:30:00", "to": "13:00:00" }
+  ]
+}
