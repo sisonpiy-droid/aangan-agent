@@ -319,7 +319,7 @@ const dueChip = iso => {
   if (!iso) return '';
   const ms = Date.parse(iso) - Date.now(), d = Math.round(Math.abs(ms) / 864e5), hrs = Math.round(Math.abs(ms) / 36e5);
   const gap = d >= 1 ? `${d} day${d > 1 ? 's' : ''}` : `${Math.max(hrs, 1)} h`;
-  return `<div class="due ${ms < 0 ? 'late' : ms < 7 * 864e5 ? 'soon' : ''}">Due ${esc(day(iso))} · ${ms < 0 ? `overdue ${gap}` : `in ${gap}`}</div>`;
+  return `<div class="due ${ms < 0 ? 'late' : ms < 7 * 864e5 ? 'soon' : ''}">Due ${esc(day(iso))} · ${ms < 0 ? (d > 30 ? 'older than a month' : `overdue ${gap}`) : `in ${gap}`}</div>`;
 };
 const sentChip = r => { const d = r.delivery; const ok = d && ['sms', 'email'].filter(k => d[k] === 'sent'); return ok?.length ? `<div class="sentok">Link sent by ${ok.map(k => (k === 'sms' ? 'SMS' : 'email')).join(' and ')}</div>` : d && Object.values(d).some(v => String(v).startsWith('failed')) ? '<div class="due late">Link could not be sent</div>' : ''; };
 const label = r => r.name ?? (r.ref ? `${CH[r.channel] ?? 'Enquiry'} ${r.ref}` : 'Caller');
@@ -443,7 +443,7 @@ function render(d) {
     ['Sent to designers', s.QUALIFIED ?? 0, `${pct(s.QUALIFIED ?? 0, d.calls)} of calls`, 'hot'],
     ['Needs review', s.NEEDS_REVIEW ?? 0, 'a human decides'],
     booking,
-    ['Handoff time', dur(d.medianHandoffSec), 'median, call end → Telegram'],
+    d.medianHandoffSec == null ? ['Handoff time', 'Live calls only', 'imported enquiries have no call; appears after a live call'] : ['Handoff time', dur(d.medianHandoffSec), 'median, call end → Telegram'],
     ['Cost to run', inr(d.cost.total), `${inr(d.cost.perCall)} per call · ${d.minutes} min`],
   ];
   const more = [
@@ -473,7 +473,7 @@ function render(d) {
   $('barsLabel').textContent = `${days[0]} → ${days.at(-1)} · busiest day ${max} calls`;
 
   list($('flags'), d.flags); list($('declined'), d.declineReasons); list($('review'), d.reviewReasons);
-  if (!Object.keys(d.flags).length) $('flags').innerHTML = '<li class="empty">No prices quoted and no slots promised by the agent.</li>';
+  if (!Object.keys(d.flags).length) $('flags').innerHTML = `<li class="empty">${d.channels?.phone ?? d.calls} calls scanned: 0 prices quoted, 0 slots promised.</li>`;
 }
 
 $('refresh').addEventListener('click', load);
