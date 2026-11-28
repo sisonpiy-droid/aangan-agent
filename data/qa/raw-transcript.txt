@@ -1,220 +1,376 @@
-[10:06:30] Hello, my friend told me you treat hair fall. Can I ask something?
-[10:08:04] Hi, welcome, please come in.
-[10:08:09] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
-[10:08:15] Okay, I will do the test now.
-[10:10:39] Hi, I want to know about your hair treatment.
-[10:10:55] Hi, welcome, please come in.
-[10:11:05] Have you taken any hair treatment before?
-[10:11:11] No, first time. Hair fall has been bad since the summer.
-[10:11:16] The best first step is our scalp test. It takes ten minutes and tells us your hair stage. Shall I book it now?
-[10:11:20] Okay, I will do the test now.
-[10:12:44] Kesh store, good evening. Yes, the courier was sent yesterday.
-[10:12:50] It should reach you in two days. Anything else? Thank you.
-[10:14:48] Hi, I want to know about your hair treatment.
-[10:14:53] Hello, welcome to Kesh.
-[10:15:04] Have you taken any hair treatment before?
-[10:15:09] Not with Kesh. I tried oils and shampoos but nothing helped.
-[10:15:18] Don't waste my time, I'm busy. Ask somebody else.
-[10:15:24] The best first step is our scalp test. It takes ten minutes and tells us your hair stage. Shall I book it now?
-[10:15:29] Alright, thank you.
-[10:17:03] Hi, I want to know about your hair treatment.
-[10:17:35] Hello, welcome to Kesh.
-[10:17:45] May I know what hair problem you are facing?
-[10:17:49] Not with Kesh. I tried oils and shampoos but nothing helped.
-[10:18:00] Alright, the coach number is printed on the box if you need it.
-[10:18:12] Alright, thank you.
-[10:19:56] Hi, I'm here for my follow-up. I started the kit three months ago.
-[10:20:03] Good afternoon, welcome to Kesh.
-[10:20:12] Since it has been a while, please take your repeat scalp test today so the coach can see your progress.
-[10:20:16] Alright, thank you.
-[10:21:04] Kesh store, good evening. Yes, the courier was sent yesterday.
-[10:21:13] It should reach you in two days. Anything else? Thank you.
-[10:21:39] I'm losing a lot of hair these days, is this the Kesh store?
-[10:22:15] Hi, welcome, please come in.
-[10:22:19] Have you taken any hair treatment before?
-[10:22:28] Not with Kesh. I tried oils and shampoos but nothing helped.
-[10:22:36] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
-[10:22:47] Alright, thank you.
-[10:24:26] Hi, I'm here for my follow-up. I started the kit three months ago.
-[10:26:35] Good afternoon, welcome to Kesh.
-[10:26:40] Let us do your repeat scalp test now, then the doctor can adjust your plan.
-[10:26:47] Alright, thank you.
-[10:28:08] Hello, Kesh store. Yes madam, I am the receptionist.
-[10:28:12] Your appointment is at four o clock today, yes.
-[10:28:18] Please come ten minutes early. Thank you, bye.
-[10:29:16] Hi, I've been using the medicines for two months, wanted to check how it is going.
-[10:29:33] Good afternoon, welcome to Kesh.
-[10:29:44] Let us do your repeat scalp test now, then the doctor can adjust your plan.
-[10:29:55] Alright, thank you.
-[10:31:11] Hi, I want to know about your hair treatment.
-[10:31:41] Hi, welcome, please come in.
-[10:31:51] The best first step is our scalp test. It takes ten minutes and tells us your hair stage. Shall I book it now?
-[10:32:02] Yes please, let us do it.
-[10:32:57] Hi, I've been using the medicines for two months, wanted to check how it is going.
-[10:33:39] Hello, welcome to Kesh.
-[10:33:44] I already told you, read the board. Why are you asking me again?
-[10:33:53] Since it has been a while, please take your repeat scalp test today so the coach can see your progress.
-[10:33:59] Alright, thank you.
-[10:35:55] Hello, I was here in August, I came to show my progress.
-[10:38:25] Hello, welcome to Kesh.
-[10:38:31] Since it has been a while, please take your repeat scalp test today so the coach can see your progress.
-[10:38:37] Alright, thank you.
-[10:40:50] I'm losing a lot of hair these days, is this the Kesh store?
-[10:41:29] Good afternoon, welcome to Kesh.
-[10:41:33] Is this your first time with us?
-[10:41:40] First time. My hair is thinning at the front and it worries me.
-[10:41:50] Okay, noted. Thank you for coming in.
-[10:41:54] Okay, thanks.
-[10:42:34] Hi, I want to know about your hair treatment.
-[10:43:15] Hi, welcome, please come in.
-[10:43:20] May I know what hair problem you are facing?
-[10:43:30] First time. My hair is thinning at the front and it worries me.
-[10:43:36] The best first step is our scalp test. It takes ten minutes and tells us your hair stage. Shall I book it now?
-[10:43:44] Yes please, let us do it.
-[10:44:34] Hello, Kesh store. Yes madam, I am the receptionist.
-[10:44:41] Your appointment is at four o clock today, yes.
-[10:44:50] Please come ten minutes early. Thank you, bye.
-[10:46:53] Hello, I was here in August, I came to show my progress.
-[10:48:53] Hi, welcome, please come in.
-[10:49:03] Okay, noted. Thank you for coming in.
+[10:06:40] Hi, mera hair fall bahut badh gaya hai, aap log kya karte ho?
+[10:08:14] Good morning, welcome.
+[10:08:22] How long before I see results?
+[10:08:28] Most people start seeing less hair fall in three to four months.
+[10:08:40] Our scalp test will show what is really causing this. Can I take you to the test room now?
+[10:08:49] Alright, show me where.
+[10:10:07] Hello, Kesh store. Yes madam, I am the receptionist.
+[10:10:19] Your appointment is at four o clock today, yes.
+[10:10:26] Please come ten minutes early. Thank you, bye.
+[10:12:30] Hi, I saw your board outside. What is this about?
+[10:14:07] Good afternoon, welcome to Kesh.
+[10:14:18] What brings you in today, hair fall or something else?
+[10:14:28] First time. My hair is thinning at the front and it worries me.
+[10:14:35] Our scalp test will show what is really causing this. Can I take you to the test room now?
+[10:14:41] Yes please, let us do it.
+[10:15:45] Hello, Kesh. One minute please, let me check.
+[10:15:52] Yes, your repeat scalp test is booked for Saturday at eleven.
+[10:16:00] Okay, see you then. Bye.
+[10:18:23] Hello, I was here in August, I came to show my progress.
+[10:18:52] Hi, welcome, please come in.
+[10:19:02] May I have your phone number to pull up your file?
+[10:19:12] I think it is working but slowly.
+[10:19:23] The repeat scalp test is how we track progress. Can I start it for you right away?
+[10:19:30] Sure, how long will it take?
+[10:21:56] Excuse me, I saw an ad on Instagram for hair fall. Is this the place?
+[10:23:35] Good afternoon, welcome to Kesh.
+[10:23:40] What brings you in today, hair fall or something else?
+[10:23:48] No, first time. Hair fall has been bad since the summer.
+[10:23:53] How much does the treatment cost?
+[10:23:58] It depends on the plan the doctor recommends, there is no single price.
+[10:24:07] Alright, the coach number is printed on the box if you need it.
+[10:24:11] Theek hai, dhanyavaad.
+[10:25:03] Hello, Kesh. One minute please, let me check.
+[10:25:12] Yes, your repeat scalp test is booked for Saturday at eleven.
+[10:25:16] Okay, see you then. Bye.
+[10:26:08] Hi, I saw your board outside. What is this about?
+[10:26:12] Hi, welcome, please come in.
+[10:26:23] Is this your first time with us?
+[10:26:33] About six months now. I tried an onion oil, it did nothing.
+[10:26:44] Sure, drop by whenever you are free.
+[10:26:51] Okay, I will come back some other day.
+[10:27:30] Hi, I want to know about your hair treatment.
+[10:27:37] Good afternoon, welcome to Kesh.
+[10:27:44] What brings you in today, hair fall or something else?
+[10:27:48] Not with you. I tried oils and shampoos but nothing helped.
+[10:27:52] Are the medicines ayurvedic? Any side effects?
+[10:27:58] Yes, they are ayurvedic and doctor approved. Side effects are rare.
+[10:28:04] Everyone asks the same silly thing. Just look at the website.
+[10:28:16] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
+[10:28:26] Okay, I will do the test now.
+[10:30:14] Hi, I was passing by and wanted to check what you offer for dandruff and hair fall.
+[10:30:27] Good afternoon, welcome to Kesh.
+[10:30:37] Can I speak to the doctor?
+[10:30:48] The doctor takes video calls. Your hair coach sets that up.
+[10:30:54] Alright, the coach number is printed on the box if you need it.
+[10:31:03] Theek hai, dhanyavaad.
+[10:33:10] Hi, mera hair fall bahut badh gaya hai, aap log kya karte ho?
+[10:36:00] Hi, welcome to Kesh, please have a seat.
+[10:36:04] Have you taken any hair treatment before?
+[10:36:08] Haan, pichle teen mahine se bahut girta hai.
+[10:36:13] How long before I see results?
+[10:36:18] Most people start seeing less hair fall in three to four months.
+[10:36:28] Okay, our coach will be in touch if you leave your number.
+[10:36:38] Sure, let me think about it.
+[10:39:16] Hi, I'm here for my follow-up. I started the kit three months ago.
+[10:39:17] Good afternoon, welcome to Kesh.
+[10:39:29] May I have your phone number to pull up your file?
+[10:39:41] The number ends with 4821.
+[10:39:49] Does it work for women too?
+[10:40:00] Yes, we treat both men and women.
+[10:40:10] Right, feel free to look at the brochure on the table.
+[10:40:19] Okay, I will come back some other day.
+[10:41:10] Hello, I was here in August, I came to show my progress.
+[10:43:06] Good afternoon, welcome to Kesh.
+[10:43:15] May I have your phone number to pull up your file?
+[10:43:27] Hair fall has reduced a lot but I still have thin patches.
+[10:43:34] Alright, the coach number is printed on the box if you need it.
+[10:43:42] Theek hai, dhanyavaad.
+[10:46:24] Hi, meri treatment chal rahi hai, do mahine ho gaye. Progress dekhni thi.
+[10:46:55] Good afternoon, welcome to Kesh.
+[10:47:07] May I have your phone number to pull up your file?
+[10:47:16] The number ends with 4821.
+[10:47:21] The repeat scalp test is how we track progress. Can I start it for you right away?
+[10:47:28] Yes please, let us do it.
+[10:48:35] Namaste, ek dost ne bataya tha ki yahan hair treatment hota hai.
+[10:48:38] Namaste, welcome to Kesh.
+[10:48:50] Are the medicines ayurvedic? Any side effects?
+[10:48:59] Yes, they are ayurvedic and doctor approved. Side effects are rare.
+[10:49:06] Alright, the coach number is printed on the box if you need it.
 [10:49:10] Sure, let me think about it.
-[10:50:59] Hello, Kesh. Yes sir, the coach will call you back.
-[10:51:08] No, I cannot say that on the phone, please visit the store.
-[10:51:13] Okay, thank you, bye.
-[10:52:36] Hi, I've been using the medicines for two months, wanted to check how it is going.
-[10:53:10] Good afternoon, welcome to Kesh.
-[10:53:15] You are due for the repeat scalp test. It takes ten minutes, shall we do it now?
-[10:53:20] Okay, I will do the test now.
-[10:55:20] Hi, I saw your board outside. What is this about?
-[10:55:45] Hello, welcome to Kesh.
-[10:55:57] Have you taken any hair treatment before?
-[10:56:09] First time. My hair is thinning at the front and it worries me.
-[10:56:15] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
-[10:56:23] Okay, I will do the test now.
-[10:57:37] Hello, my friend told me you treat hair fall. Can I ask something?
-[10:57:48] Hello, welcome to Kesh.
-[10:57:55] Have you taken any hair treatment before?
-[10:58:06] Not with Kesh. I tried oils and shampoos but nothing helped.
-[10:58:15] Everyone asks the same silly thing. Just look at the website.
-[10:58:22] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
-[10:58:32] Alright, thank you.
-[11:00:05] Hi, I want to know about your hair treatment.
-[11:01:37] Hi, welcome, please come in.
-[11:01:43] Have you taken any hair treatment before?
-[11:01:51] No, first time. Hair fall has been bad since the summer.
-[11:01:59] Fine, the details are on our website whenever you want to read them.
-[11:02:06] Sure, let me think about it.
-[11:03:42] Hi, I saw your board outside. What is this about?
-[11:04:24] Good afternoon, welcome to Kesh.
-[11:04:28] Have you taken any hair treatment before?
-[11:04:38] First time. My hair is thinning at the front and it worries me.
-[11:04:46] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
-[11:04:50] Okay, I will do the test now.
-[11:05:24] Hi, I want to know about your hair treatment.
-[11:05:59] Good afternoon, welcome to Kesh.
-[11:06:05] Have you taken any hair treatment before?
-[11:06:11] First time. My hair is thinning at the front and it worries me.
-[11:06:21] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
-[11:06:25] Okay, I will do the test now.
-[11:07:34] Hi, I saw your board outside. What is this about?
-[11:08:14] Good afternoon, welcome to Kesh.
-[11:08:26] Have you taken any hair treatment before?
-[11:08:38] First time. My hair is thinning at the front and it worries me.
-[11:08:47] I have no time for this, come back later.
-[11:08:53] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
-[11:08:57] Yes please, let us do it.
-[11:10:09] Hi, I've been using the medicines for two months, wanted to check how it is going.
-[11:12:10] Hi, welcome, please come in.
-[11:12:18] Let us do your repeat scalp test now, then the doctor can adjust your plan.
-[11:12:29] Yes please, let us do it.
-[11:13:18] Hi, I'm here for my follow-up. I started the kit three months ago.
-[11:14:00] Hi, welcome, please come in.
-[11:14:09] Let us do your repeat scalp test now, then the doctor can adjust your plan.
-[11:14:19] Yes please, let us do it.
-[11:16:27] Hello, my friend told me you treat hair fall. Can I ask something?
-[11:17:55] Hi, welcome, please come in.
-[11:18:05] Have you taken any hair treatment before?
-[11:18:09] No, first time. Hair fall has been bad since the summer.
-[11:18:19] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
-[11:18:26] Yes please, let us do it.
-[11:20:44] I'm losing a lot of hair these days, is this the Kesh store?
-[11:21:06] Hello, welcome to Kesh.
-[11:21:17] Is this your first time with us?
-[11:21:26] Not with Kesh. I tried oils and shampoos but nothing helped.
-[11:21:36] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
-[11:21:44] Alright, thank you.
-[11:22:16] I'm losing a lot of hair these days, is this the Kesh store?
-[11:23:54] Hello, welcome to Kesh.
-[11:24:04] Is this your first time with us?
-[11:24:14] No, first time. Hair fall has been bad since the summer.
-[11:24:20] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
-[11:24:26] Okay, I will do the test now.
-[11:26:21] Hi, I want to know about your hair treatment.
-[11:28:52] Hi, welcome, please come in.
-[11:29:01] Have you taken any hair treatment before?
-[11:29:05] First time. My hair is thinning at the front and it worries me.
-[11:29:10] Sure, you can pick the products up at the counter.
-[11:29:21] Sure, let me think about it.
-[11:30:59] Hi, I've been using the medicines for two months, wanted to check how it is going.
-[11:31:26] Hi, welcome, please come in.
-[11:31:36] Okay, noted. Thank you for coming in.
-[11:31:48] Alright, thank you.
-[11:33:03] Hi, I'm here for my follow-up. I started the kit three months ago.
-[11:34:52] Hi, welcome, please come in.
-[11:34:59] Okay, noted. Thank you for coming in.
-[11:35:06] Okay, thanks.
-[11:35:46] I'm losing a lot of hair these days, is this the Kesh store?
-[11:36:25] Hi, welcome, please come in.
-[11:36:32] Alright, the coach number is printed on the box if you need it.
-[11:36:42] Sure, let me think about it.
-[11:37:36] Hi, I saw your board outside. What is this about?
-[11:37:36] Hi, welcome, please come in.
-[11:37:43] Have you taken any hair treatment before?
-[11:37:50] No, first time. Hair fall has been bad since the summer.
-[11:37:59] I already told you, read the board. Why are you asking me again?
-[11:38:09] Alright, the coach number is printed on the box if you need it.
-[11:38:18] Alright, thank you.
-[11:40:24] I'm losing a lot of hair these days, is this the Kesh store?
-[11:40:25] Hi, welcome, please come in.
-[11:40:37] Alright, the coach number is printed on the box if you need it.
-[11:40:49] Alright, thank you.
-[11:42:11] I'm losing a lot of hair these days, is this the Kesh store?
-[11:42:17] Hi, welcome, please come in.
-[11:42:28] Have you taken any hair treatment before?
-[11:42:39] Not with Kesh. I tried oils and shampoos but nothing helped.
-[11:42:46] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
-[11:42:58] Alright, thank you.
-[11:44:38] Hi, I've been using the medicines for two months, wanted to check how it is going.
-[11:44:50] Good afternoon, welcome to Kesh.
-[11:44:56] Since it has been a while, please take your repeat scalp test today so the coach can see your progress.
-[11:45:07] Alright, thank you.
-[11:46:39] Hi, I'm here for my follow-up. I started the kit three months ago.
-[11:47:04] Hello, welcome to Kesh.
-[11:47:10] Let us do your repeat scalp test now, then the doctor can adjust your plan.
-[11:47:14] Yes please, let us do it.
-[11:47:45] Hi, I want to know about your hair treatment.
-[11:50:17] Good afternoon, welcome to Kesh.
-[11:50:23] Everyone asks the same silly thing. Just look at the website.
-[11:50:28] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
-[11:50:33] Alright, thank you.
-[11:52:35] Hello, Kesh store. Yes madam, I am the receptionist.
-[11:52:39] Your appointment is at four o clock today, yes.
-[11:52:43] Please come ten minutes early. Thank you, bye.
-[11:54:41] Hi, I want to know about your hair treatment.
-[11:55:21] Hi, welcome, please come in.
-[11:55:27] Sure, you can pick the products up at the counter.
-[11:55:33] Okay, thanks.
-[11:57:05] Hi, I saw your board outside. What is this about?
-[11:57:25] Hello, welcome to Kesh.
-[11:57:31] Sure, you can pick the products up at the counter.
-[11:57:38] Sure, let me think about it.
-[11:58:33] Hi, I saw your board outside. What is this about?
-[11:58:37] Good afternoon, welcome to Kesh.
-[11:58:48] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
-[11:58:55] Okay, I will do the test now.
-[12:01:00] Hello, my friend told me you treat hair fall. Can I ask something?
-[12:02:42] Hello, welcome to Kesh.
-[12:02:51] Have you taken any hair treatment before?
-[12:02:55] First time. My hair is thinning at the front and it worries me.
-[12:03:05] Fine, the details are on our website whenever you want to read them.
-[12:03:15] Sure, let me think about it.
+[10:51:41] Namaste, ek dost ne bataya tha ki yahan hair treatment hota hai.
+[10:54:12] Namaste, welcome to Kesh.
+[10:54:23] Does it work for women too?
+[10:54:31] Yes, we treat both men and women.
+[10:54:40] Why are you asking so many questions? Just buy something or leave.
+[10:54:49] Okay, our coach will be in touch if you leave your number.
+[10:54:54] Alright, thank you.
+[10:56:05] Excuse me, I saw an ad on Instagram for hair fall. Is this the place?
+[10:56:22] Hi, welcome, please come in.
+[10:56:31] Okay, our coach will be in touch if you leave your number.
+[10:56:37] Sure, let me think about it.
+[10:58:00] Hello, my kit is almost over and I wanted to know what next.
+[10:58:16] Namaste, welcome to Kesh.
+[10:58:23] Sure, can you tell me your registered mobile number?
+[10:58:33] Mujhe thoda fark dikh raha hai, par poora nahi.
+[10:58:41] Aapka repeat scalp test due hai, abhi kara lete hain taaki plan update ho sake.
+[10:58:46] Yes please, let us do it.
+[11:00:44] Hello, my friend told me you treat hair fall. Can I ask something?
+[11:00:55] Hi, welcome to Kesh, please have a seat.
+[11:01:03] May I know what hair problem you are facing?
+[11:01:11] Not with you. I tried oils and shampoos but nothing helped.
+[11:01:23] Can I speak to the doctor?
+[11:01:35] The doctor takes video calls. Your hair coach sets that up.
+[11:01:44] Before any plan we do a scalp test here in the store. Please come, let me start it for you.
+[11:01:48] Haan, theek hai, kara deta hoon.
+[11:03:57] Kesh store, good evening. Yes, the courier was sent yesterday.
+[11:04:04] It should reach you in two days. Anything else? Thank you.
+[11:06:19] Hi, I was passing by and wanted to check what you offer for dandruff and hair fall.
+[11:06:20] Good afternoon, welcome to Kesh.
+[11:06:29] May I know what hair problem you are facing?
+[11:06:35] Mostly at the crown. My father was bald early, so I am scared.
+[11:06:41] Are the medicines ayurvedic? Any side effects?
+[11:06:48] Yes, they are ayurvedic and doctor approved. Side effects are rare.
+[11:06:57] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
+[11:07:06] Alright, show me where.
+[11:07:42] Hello, my friend told me you treat hair fall. Can I ask something?
+[11:08:11] Good morning, welcome.
+[11:08:23] Can I speak to the doctor?
+[11:08:31] The doctor takes video calls. Your hair coach sets that up.
+[11:08:42] Our scalp test will show what is really causing this. Can I take you to the test room now?
+[11:08:54] Sure, how long will it take?
+[11:09:54] Hello, my kit is almost over and I wanted to know what next.
+[11:10:02] Hi, welcome to Kesh, please have a seat.
+[11:10:13] Sure, can you tell me your registered mobile number?
+[11:10:25] Mujhe thoda fark dikh raha hai, par poora nahi.
+[11:10:36] You are due for the repeat scalp test. It takes ten minutes, shall we do it now?
+[11:10:41] Yes please, let us do it.
+[11:11:57] Is the doctor here? I have a hair thinning problem.
+[11:13:42] Namaste, welcome to Kesh.
+[11:13:52] Have you taken any hair treatment before?
+[11:13:59] Mostly at the crown. My father was bald early, so I am scared.
+[11:14:04] How much does the treatment cost?
+[11:14:10] It depends on the plan the doctor recommends, there is no single price.
+[11:14:20] Why not do the scalp test right now? It is free, and then you will know your exact hair stage.
+[11:14:27] Okay, I will do the test now.
+[11:16:37] Hi, I want to know about your hair treatment.
+[11:17:52] Good morning, welcome.
+[11:18:02] What brings you in today, hair fall or something else?
+[11:18:10] About six months now. I tried an onion oil, it did nothing.
+[11:18:18] Are the medicines ayurvedic? Any side effects?
+[11:18:27] Yes, they are ayurvedic and doctor approved. Side effects are rare.
+[11:18:32] Fine, the details are on our website whenever you want to read them.
+[11:18:44] Theek hai, dhanyavaad.
+[11:20:41] I'm losing a lot of hair these days, is this the Kesh store?
+[11:21:02] Hello, welcome to Kesh.
+[11:21:14] Is this your first time with us?
+[11:21:23] About six months now. I tried an onion oil, it did nothing.
+[11:21:33] How much does the treatment cost?
+[11:21:37] It depends on the plan the doctor recommends, there is no single price.
+[11:21:47] Right, feel free to look at the brochure on the table.
+[11:21:54] Sure, let me think about it.
+[11:23:07] Hello, my hairline is going back. Can someone tell me what to do?
+[11:23:11] Good morning, welcome.
+[11:23:18] What brings you in today, hair fall or something else?
+[11:23:26] About six months now. I tried an onion oil, it did nothing.
+[11:23:31] Are the medicines ayurvedic? Any side effects?
+[11:23:38] Yes, they are ayurvedic and doctor approved. Side effects are rare.
+[11:23:47] Our scalp test will show what is really causing this. Can I take you to the test room now?
+[11:23:53] Sure, how long will it take?
+[11:26:06] Hello, my kit is almost over and I wanted to know what next.
+[11:26:43] Good morning, welcome.
+[11:26:50] Sure, can you tell me your registered mobile number?
+[11:26:56] The number ends with 4821.
+[11:27:02] How long before I see results?
+[11:27:12] Most people start seeing less hair fall in three to four months.
+[11:27:17] Okay, our coach will be in touch if you leave your number.
+[11:27:28] Sure, let me think about it.
+[11:29:16] Hi, I did the scalp test here earlier. Is it time for the next one?
+[11:29:21] Hi, welcome to Kesh, please have a seat.
+[11:29:29] May I have your phone number to pull up your file?
+[11:29:39] The number ends with 4821.
+[11:29:47] Are the medicines ayurvedic? Any side effects?
+[11:29:57] Yes, they are ayurvedic and doctor approved. Side effects are rare.
+[11:30:07] You are due for the repeat scalp test. It takes ten minutes, shall we do it now?
+[11:30:18] Sure, how long will it take?
+[11:30:45] Hi, I want to know about your hair treatment.
+[11:32:24] Hi, welcome, please come in.
+[11:32:28] Can I speak to the doctor?
+[11:32:38] The doctor takes video calls. Your hair coach sets that up.
+[11:32:47] Sure, drop by whenever you are free.
+[11:32:58] Theek hai, dhanyavaad.
+[11:35:32] Hi, I did the scalp test here earlier. Is it time for the next one?
+[11:36:15] Hi, welcome to Kesh, please have a seat.
+[11:36:27] Sure, can you tell me your registered mobile number?
+[11:36:34] Hair fall has reduced a lot but I still have thin patches.
+[11:36:39] Kya diet bhi badalni padegi?
+[11:36:49] Haan, coach aapko diet ke baare mein batayega.
+[11:37:01] Let us do your repeat scalp test now, then the doctor can adjust your plan.
+[11:37:09] Alright, show me where.
+[11:39:56] Is the doctor here? I have a hair thinning problem.
+[11:40:34] Hello, welcome to Kesh.
+[11:40:43] Is this your first time with us?
+[11:40:48] First time. My hair is thinning at the front and it worries me.
+[11:40:58] Aap pehle scalp test kara lijiye, sirf das minute lagte hain. Main abhi shuru kar deti hoon.
+[11:41:03] Haan, theek hai, kara deta hoon.
+[11:41:47] Namaste, ek dost ne bataya tha ki yahan hair treatment hota hai.
+[11:42:11] Namaste, welcome to Kesh.
+[11:42:18] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
+[11:42:30] Sure, how long will it take?
+[11:43:32] Hi, I did the scalp test here earlier. Is it time for the next one?
+[11:45:57] Good afternoon, welcome to Kesh.
+[11:46:01] Sure, can you tell me your registered mobile number?
+[11:46:10] It is 98200 12345.
+[11:46:15] Kya diet bhi badalni padegi?
+[11:46:27] Haan, coach aapko diet ke baare mein batayega.
+[11:46:38] Since it has been a while, please take your repeat scalp test today so the coach can see your progress.
+[11:46:42] Yes please, let us do it.
+[11:47:49] Hello, Kesh store. Yes madam, I am the receptionist.
+[11:48:00] Your appointment is at four o clock today, yes.
+[11:48:10] Please come ten minutes early. Thank you, bye.
+[11:49:28] Hi, I want to know about your hair treatment.
+[11:50:07] Hello, welcome to Kesh.
+[11:50:17] Can I speak to the doctor?
+[11:50:25] The doctor takes video calls. Your hair coach sets that up.
+[11:50:33] I would suggest taking the scalp test today, it is quick and the coach can then explain everything properly.
+[11:50:45] Haan, theek hai, kara deta hoon.
+[11:53:00] I'm losing a lot of hair these days, is this the Kesh store?
+[11:53:20] Hi, welcome, please come in.
+[11:53:24] May I know what hair problem you are facing?
+[11:53:30] Haan, pichle teen mahine se bahut girta hai.
+[11:53:34] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
+[11:53:44] Okay, I will do the test now.
+[11:56:11] Hello, my hairline is going back. Can someone tell me what to do?
+[11:56:18] Good morning, welcome.
+[11:56:27] Kya diet bhi badalni padegi?
+[11:56:36] Haan, coach aapko diet ke baare mein batayega.
+[11:56:45] Why not do the scalp test right now? It is free, and then you will know your exact hair stage.
+[11:56:55] Yes please, let us do it.
+[11:59:04] I'm losing a lot of hair these days, is this the Kesh store?
+[11:59:20] Hi, welcome, please come in.
+[11:59:30] Kab se hair fall ho raha hai, aur kya aapne kuch try kiya hai?
+[11:59:41] No, first time. Hair fall has been bad since the summer.
+[11:59:47] How long before I see results?
+[11:59:58] Most people start seeing less hair fall in three to four months.
+[12:00:07] I would suggest taking the scalp test today, it is quick and the coach can then explain everything properly.
+[12:00:14] Yes please, let us do it.
+[12:01:22] Hi, I was passing by and wanted to check what you offer for dandruff and hair fall.
+[12:01:48] Hi, welcome to Kesh, please have a seat.
+[12:01:53] Aap pehle scalp test kara lijiye, sirf das minute lagte hain. Main abhi shuru kar deti hoon.
+[12:02:03] Haan, theek hai, kara deta hoon.
+[12:02:53] Hi, I did the scalp test here earlier. Is it time for the next one?
+[12:03:23] Good afternoon, welcome to Kesh.
+[12:03:27] May I have your phone number to pull up your file?
+[12:03:37] Hair fall has reduced a lot but I still have thin patches.
+[12:03:47] Let us do your repeat scalp test now, then the doctor can adjust your plan.
+[12:03:54] Okay, I will do the test now.
+[12:06:40] Hi, meri treatment chal rahi hai, do mahine ho gaye. Progress dekhni thi.
+[12:07:24] Hi, welcome, please come in.
+[12:07:35] Sure, can you tell me your registered mobile number?
+[12:07:47] Mujhe thoda fark dikh raha hai, par poora nahi.
+[12:07:54] Aapka repeat scalp test due hai, abhi kara lete hain taaki plan update ho sake.
+[12:08:02] Okay, I will do the test now.
+[12:10:40] Namaste, ek dost ne bataya tha ki yahan hair treatment hota hai.
+[12:10:58] Namaste, welcome to Kesh.
+[12:11:04] Kab se hair fall ho raha hai, aur kya aapne kuch try kiya hai?
+[12:11:08] About six months now. I tried an onion oil, it did nothing.
+[12:11:14] Does it work for women too?
+[12:11:26] Yes, we treat both men and women.
+[12:11:32] We start with a free scalp test, it shows the cause of your hair fall. Can I take you through it right now?
+[12:11:41] Haan, theek hai, kara deta hoon.
+[12:14:18] Hi, I've been using the medicines for two months, wanted to check how it is going.
+[12:14:37] Hi, welcome, please come in.
+[12:14:49] Sure, can you tell me your registered mobile number?
+[12:14:57] The number ends with 4821.
+[12:15:03] Can I speak to the doctor?
+[12:15:15] The doctor takes video calls. Your hair coach sets that up.
+[12:15:25] You are due for the repeat scalp test. It takes ten minutes, shall we do it now?
+[12:15:37] Sure, how long will it take?
+[12:16:23] Excuse me, I saw an ad on Instagram for hair fall. Is this the place?
+[12:16:50] Hi, welcome to Kesh, please have a seat.
+[12:16:55] Have you taken any hair treatment before?
+[12:17:03] About six months now. I tried an onion oil, it did nothing.
+[12:17:12] The best first step is our scalp test. It takes ten minutes and tells us your hair stage. Shall I book it now?
+[12:17:18] Alright, show me where.
+[12:19:24] Hi, I want to know about your hair treatment.
+[12:21:25] Namaste, welcome to Kesh.
+[12:21:36] May I know what hair problem you are facing?
+[12:21:47] About six months now. I tried an onion oil, it did nothing.
+[12:21:55] Sure, drop by whenever you are free.
+[12:22:02] Okay, thanks.
+[12:23:53] Hello, I was here in August, I came to show my progress.
+[12:24:01] Good morning, welcome.
+[12:24:07] May I have your phone number to pull up your file?
+[12:24:19] The number ends with 4821.
+[12:24:26] Look, I cannot explain everything to everybody. Wait over there.
+[12:24:31] Before your next kit, we need a repeat scalp test. Please come this way.
+[12:24:43] Sure, how long will it take?
+[12:27:29] Hi, I'm here for my follow-up. I started the kit three months ago.
+[12:28:02] Hi, welcome, please come in.
+[12:28:10] May I have your phone number to pull up your file?
+[12:28:14] I think it is working but slowly.
+[12:28:26] How much does the treatment cost?
+[12:28:37] It depends on the plan the doctor recommends, there is no single price.
+[12:28:47] Alright, the coach number is printed on the box if you need it.
+[12:28:52] Okay, I will come back some other day.
+[12:30:47] Namaste, ek dost ne bataya tha ki yahan hair treatment hota hai.
+[12:30:58] Good morning, welcome.
+[12:31:03] Is this your first time with us?
+[12:31:13] Haan, pichle teen mahine se bahut girta hai.
+[12:31:21] Theek hai, koi sawaal ho toh phone kar lijiye.
+[12:31:30] Okay, I will come back some other day.
+[12:33:16] Excuse me, I saw an ad on Instagram for hair fall. Is this the place?
+[12:33:36] Hi, welcome to Kesh, please have a seat.
+[12:33:40] May I know what hair problem you are facing?
+[12:33:47] No, first time. Hair fall has been bad since the summer.
+[12:33:55] I would suggest taking the scalp test today, it is quick and the coach can then explain everything properly.
+[12:34:06] Sure, how long will it take?
+[12:36:52] Hello, my friend told me you treat hair fall. Can I ask something?
+[12:37:01] Hi, welcome to Kesh, please have a seat.
+[12:37:08] Kab se hair fall ho raha hai, aur kya aapne kuch try kiya hai?
+[12:37:13] First time. My hair is thinning at the front and it worries me.
+[12:37:17] Why not do the scalp test right now? It is free, and then you will know your exact hair stage.
+[12:37:29] Yes please, let us do it.
+[12:38:52] Hi, I was passing by and wanted to check what you offer for dandruff and hair fall.
+[12:39:01] Good morning, welcome.
+[12:39:07] Is this your first time with us?
+[12:39:18] First time. My hair is thinning at the front and it worries me.
+[12:39:24] Fine, the details are on our website whenever you want to read them.
+[12:39:35] Theek hai, dhanyavaad.
+[12:41:14] Hi, I saw your board outside. What is this about?
+[12:41:53] Namaste, welcome to Kesh.
+[12:41:59] Kab se hair fall ho raha hai, aur kya aapne kuch try kiya hai?
+[12:42:07] Not with you. I tried oils and shampoos but nothing helped.
+[12:42:11] Our scalp test will show what is really causing this. Can I take you to the test room now?
+[12:42:23] Sure, how long will it take?
+[12:44:10] Kesh store, good evening. Yes, the courier was sent yesterday.
+[12:44:20] It should reach you in two days. Anything else? Thank you.
+[12:45:48] Hello, my kit is almost over and I wanted to know what next.
+[12:47:44] Hi, welcome, please come in.
+[12:47:50] Sure, can you tell me your registered mobile number?
+[12:47:58] I think it is working but slowly.
+[12:48:06] Theek hai, koi sawaal ho toh phone kar lijiye.
+[12:48:12] Theek hai, dhanyavaad.
+[12:49:30] Kesh store, good evening. Yes, the courier was sent yesterday.
+[12:49:36] It should reach you in two days. Anything else? Thank you.
+[12:52:15] I'm losing a lot of hair these days, is this the Kesh store?
+[12:55:10] Good afternoon, welcome to Kesh.
+[12:55:16] Is this your first time with us?
+[12:55:23] First time. My hair is thinning at the front and it worries me.
+[12:55:27] I have no time for this, come back later.
+[12:55:31] The best first step is our scalp test. It takes ten minutes and tells us your hair stage. Shall I book it now?
+[12:55:35] Yes please, let us do it.
+[12:57:09] Excuse me, I saw an ad on Instagram for hair fall. Is this the place?
+[12:57:09] Good morning, welcome.
+[12:57:16] Kab se hair fall ho raha hai, aur kya aapne kuch try kiya hai?
+[12:57:23] First time. My hair is thinning at the front and it worries me.
+[12:57:28] Everyone asks the same silly thing. Just look at the website.
+[12:57:40] Theek hai, koi sawaal ho toh phone kar lijiye.
+[12:57:47] Sure, let me think about it.
+[12:59:00] Hi, meri treatment chal rahi hai, do mahine ho gaye. Progress dekhni thi.
+[13:00:59] Hi, welcome to Kesh, please have a seat.
+[13:01:05] Sure, can you tell me your registered mobile number?
+[13:01:16] I think it is working but slowly.
+[13:01:28] Does it work for women too?
+[13:01:35] Yes, we treat both men and women.
+[13:01:40] You are due for the repeat scalp test. It takes ten minutes, shall we do it now?
+[13:01:45] Alright, show me where.
+[13:04:29] Hi, I've been using the medicines for two months, wanted to check how it is going.
+[13:04:29] Good morning, welcome.
+[13:04:39] May I have your phone number to pull up your file?
+[13:04:50] It is 98200 12345.
+[13:05:02] Does it work for women too?
+[13:05:12] Yes, we treat both men and women.
+[13:05:19] Don't waste my time, I'm busy. Ask somebody else.
+[13:05:29] You are due for the repeat scalp test. It takes ten minutes, shall we do it now?
+[13:05:37] Alright, show me where.

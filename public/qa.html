@@ -14,9 +14,9 @@
   h1 { font:600 26px/1.15 var(--serif); margin:6px 0 4px; }
   h2 { font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:26px 0 10px; font-weight:600; }
   .sub { color:var(--muted); margin:0 0 14px; max-width:48em; }
-  .note { background:#fff6e3; border:1px solid #e8cf94; color:#6d4d0c; border-radius:12px; padding:10px 14px; font-size:13.5px; margin:0 0 16px; }
+  .note summary { cursor:pointer; margin:0; font-size:13.5px; color:#6d4d0c; } .note { background:#fff6e3; border:1px solid #e8cf94; color:#6d4d0c; border-radius:12px; padding:10px 14px; font-size:13.5px; margin:0 0 16px; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 18px; }
-  .tabs { display:inline-flex; gap:2px; background:var(--soft); border-radius:999px; padding:4px; margin:6px 0 18px; flex-wrap:wrap; }
+  .tabs { position:sticky; top:8px; z-index:5; box-shadow:0 2px 10px rgba(42,33,24,.08); display:inline-flex; gap:2px; background:var(--soft); border-radius:999px; padding:4px; margin:6px 0 18px; flex-wrap:wrap; }
   .tabs button { font:inherit; border:0; background:none; padding:6px 16px; border-radius:999px; color:var(--muted); cursor:pointer; }
   .tabs button[aria-selected=true] { background:var(--card); color:var(--ink); font-weight:600; box-shadow:0 1px 3px rgba(0,0,0,.1); }
   .kpis { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin-bottom:6px; }
@@ -48,6 +48,13 @@
   .big { font:600 32px/1 var(--serif); }
   table { width:100%; border-collapse:collapse; font-size:14px; } td, th { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
   th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
+  .hist { display:grid; gap:6px; margin-top:10px; } .hrow { display:grid; grid-template-columns:90px 1fr 56px; gap:10px; align-items:center; font-size:13px; }
+  .hrow .t { height:14px; background:var(--soft); border-radius:99px; overflow:hidden; } .hrow .t i { display:block; height:100%; background:var(--accent); border-radius:99px; } .hrow .t i.g { background:var(--good); } .hrow .n { text-align:right; color:var(--muted); }
+  .insights { margin:0 0 14px; padding:0; list-style:none; display:grid; gap:8px; }
+  .insights li { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:10px 14px; font-size:14.5px; }
+  .insights li.g { border-left-color:var(--good); }
+  .good { margin-top:7px; font-size:12.5px; color:var(--good); } .good q { color:var(--ink); }
+  @media (max-width:560px) { main { padding:16px 12px 40px; } .kpi .v { font-size:26px; } .tabs button { padding:6px 11px; font-size:14px; } table { font-size:13px; } td, th { padding:6px 4px; } .hrow { grid-template-columns:70px 1fr 40px; } }
   select { font:inherit; padding:6px 14px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--ink); }
   :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 </style>
@@ -56,8 +63,8 @@
 <main>
   <a href="/">← Aangan Call Desk</a>
   <h1>Store reception QA</h1>
-  <p class="sub">A second build on the Aangan engine, to show it carries over. Aangan turns every phone enquiry into a decision. Here the same pattern runs on a hair-care store's reception desk: one raw recording is split into in-person enquiries, a rules engine decides what happens to each, and three people get their own view: the founder, the store manager and each receptionist.</p>
-  <p class="note"><b>Sample data.</b> The recording, the receptionists and the shift roster are synthetic, and the standards are my assumptions (attended within 60 seconds, a new customer is asked what they need, the scalp test is pushed, no dismissive tone). The answer key was generated with the recording, so the agreement shows the pipeline works, not how it would score on real audio.</p>
+  <p class="sub">A second build on the Aangan engine. One raw recording from a hair-care store's reception desk becomes a decision for every in-person enquiry, with a view for the founder, the store manager and each receptionist.</p>
+  <details class="note"><summary><b>Sample data.</b> Synthetic recording, receptionists and standards. Tap for details.</summary><p style="margin:8px 0 0">The recording, the receptionists and the shift roster are synthetic, and the standards are my assumptions (attended within 60 seconds, a new customer is asked what they need, the scalp test is pushed, no dismissive tone). The answer key was generated with the recording, so the agreement shows the pipeline works, not how it would score on real audio.</p></details>
 
   <div class="tabs" role="tablist">
     <button role="tab" aria-selected="true" data-t="founder">Founder</button>
@@ -83,10 +90,12 @@ const item = (i, showWho) => `<div class="item">
   ${i.why.map(w => `<span class="chip bad">${esc(w)}</span>`).join('')}
   ${i.verdict.evidence.rude[0] ? `<blockquote>“${esc(i.verdict.evidence.rude[0])}”<small>Receptionist</small></blockquote>` : ''}
   <div class="next">${esc(i.next)}</div>
+  ${(g => g ? `<div class="good">What it sounded like when a colleague got this right: <q>${esc(g)}</q></div>` : '')(goodFor(i))}
   <details><summary>Recording (${i.lines.length} lines)</summary>${i.lines.map((l, j) => { const w = i.verdict.speakers?.[j]; return `<div class="ln ${w ?? ''}"><b>${w ?? '·'}</b><span class="ts">${l.ts}</span>${esc(l.text)}</div>`; }).join('')}</details>
 </div>`;
 
 const render = {};
+let goodFor = () => null;
 let who = null;
 
 fetch('/qa-result.json').then(r => r.json()).then(d => {
@@ -97,15 +106,40 @@ fetch('/qa-result.json').then(r => r.json()).then(d => {
   const mineOf = n => audited.filter(i => i.receptionist === n);
   const rate = (xs, k) => { const ap = xs.filter(i => i.verdict[k] !== 'na'); return ap.length ? Math.round(100 * ap.filter(i => i.verdict[k] === 'pass').length / ap.length) : 0; };
   const avgWait = xs => (xs.length ? Math.round(xs.reduce((t, i) => t + (i.verdict.wait_sec ?? 0), 0) / xs.length) : 0);
+  const goods = by('ALL_GOOD');
+  goodFor = i => {
+    const t = i.verdict.customer_type, n = Number(i.id.slice(1));
+    if (i.why.includes('scalp test not pushed')) { const c = goods.filter(g => g.verdict.customer_type === t && g.verdict.evidence.scalp_test); return c.length ? c[n % c.length].verdict.evidence.scalp_test : null; }
+    if (i.why.includes('new customer not asked what they need')) { const c = goods.filter(g => g.verdict.evidence.asked); return c.length ? c[n % c.length].verdict.evidence.asked : null; }
+    return null;
+  };
+  const buckets = [['Under 30s', 0, 30], ['30–60s', 30, 61], ['1–2 min', 61, 121], ['Over 2 min', 121, 1e9]];
+  const hist = rows => { const m = Math.max(...rows.map(r => r[1]), 1); return '<div class="hist">' + rows.map(([l, n, g, txt]) => `<div class="hrow"><span>${l}</span><span class="t"><i class="${g ? 'g' : ''}" style="width:${Math.round(100 * n / m)}%"></i></span><span class="n">${txt ?? n}</span></div>`).join('') + '</div>'; };
+  const hours = [...new Set(audited.map(i => i.lines[0].ts.slice(0, 2)))].sort();
   const flags = xs => xs.filter(i => i.verdict.tone === 'fail').length;
 
+  const insights = () => {
+    const out = [];
+    const miss = sc.scalp_test.failed, tot = sc.scalp_test.checked;
+    out.push(`<li><b>${miss} of ${tot} customers left without being offered the scalp test</b>, the biggest gap. Each is a customer the hair coach can still call back.</li>`);
+    const ranked = names.map(n => ({ n, r: rate(mineOf(n), 'scalp_test') })).sort((x, y) => x.r - y.r);
+    if (ranked.length > 1) out.push(`<li><b>${esc(ranked[0].n)} pushes the scalp test least (${ranked[0].r}%)</b> against ${esc(ranked.at(-1).n)} at ${ranked.at(-1).r}%. A coaching conversation, not a warning.</li>`);
+    out.push(`<li><b>${sc.tone.failed} interactions had a dismissive line</b>, quoted below. These need the store manager, not just a note.</li>`);
+    out.push(`<li class="g"><b>${by('ALL_GOOD').length} of ${audited.length} enquiries met every standard.</b> Those are the lines to teach the others with.</li>`);
+    return `<ul class="insights">${out.join("")}</ul>`;
+  };
   render.founder = () => `
+  ${insights()}
   <div class="kpis">
     <div class="card kpi"><div class="l">In-store enquiries</div><div class="v">${audited.length}</div><div class="small">${phone.length} phone calls set aside</div></div>
     <div class="card kpi hot"><div class="l">Left without a scalp test</div><div class="v">${sc.scalp_test.failed}</div><div class="small">of ${sc.scalp_test.checked} customers: lost opportunities</div></div>
     <div class="card kpi"><div class="l">Scalp test pushed</div><div class="v">${sc.scalp_test.passRate}%</div><div class="small">new and repeat customers</div></div>
     <div class="card kpi"><div class="l">Average wait</div><div class="v">${avgWait(audited)}s</div><div class="small">${sc.wait.failed} waited over a minute</div></div>
     <div class="card kpi"><div class="l">Tone flags</div><div class="v">${sc.tone.failed}</div><div class="small">dismissive lines, with quotes</div></div>
+  </div>
+  <div class="grid" style="margin-top:12px">
+    <div class="card"><div class="small">How long customers waited to be attended</div>${hist(buckets.map(([l, lo, hi]) => [l, audited.filter(i => i.verdict.wait_sec >= lo && i.verdict.wait_sec < hi).length, lo < 61]))}</div>
+    <div class="card"><div class="small">Scalp test pushed, by hour of the day</div>${hist(hours.map(h => { const xs = audited.filter(i => i.lines[0].ts.startsWith(h) && i.verdict.scalp_test !== 'na'); const r = xs.length ? Math.round(100 * xs.filter(i => i.verdict.scalp_test === 'pass').length / xs.length) : 0; return [h + ':00', r, true, r + '% of ' + xs.length]; }))}</div>
   </div>
   <h2>Top reception problems</h2>
   <div class="grid">${d.scorecard.standards.map(s => `<div class="card"><div class="small">${esc(s.label)}</div><div class="big">${s.failed}<span class="small"> of ${s.checked} failed</span></div>
