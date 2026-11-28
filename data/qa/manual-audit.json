@@ -1,0 +1,1478 @@
+{
+ "_note": "SYNTHETIC. Answer key generated together with raw-transcript.txt (not Traya data). lines[] gives the true speaker and interaction of every line.",
+ "interactions": [
+  {
+   "id": "I01",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 94,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": false
+  },
+  {
+   "id": "I02",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 16,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I03",
+   "kind": "phone_call"
+  },
+  {
+   "id": "I04",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 5,
+   "scalp_test_pushed": true,
+   "rude_line": "Don't waste my time, I'm busy. Ask somebody else.",
+   "attended_properly": true
+  },
+  {
+   "id": "I05",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 32,
+   "scalp_test_pushed": false,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I06",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 7,
+   "scalp_test_pushed": true,
+   "rude_line": null
+  },
+  {
+   "id": "I07",
+   "kind": "phone_call"
+  },
+  {
+   "id": "I08",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 36,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I09",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 129,
+   "scalp_test_pushed": true,
+   "rude_line": null
+  },
+  {
+   "id": "I10",
+   "kind": "phone_call"
+  },
+  {
+   "id": "I11",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 17,
+   "scalp_test_pushed": true,
+   "rude_line": null
+  },
+  {
+   "id": "I12",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 30,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": false
+  },
+  {
+   "id": "I13",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 42,
+   "scalp_test_pushed": true,
+   "rude_line": "I already told you, read the board. Why are you asking me again?"
+  },
+  {
+   "id": "I14",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 150,
+   "scalp_test_pushed": true,
+   "rude_line": null
+  },
+  {
+   "id": "I15",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 39,
+   "scalp_test_pushed": false,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I16",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 41,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I17",
+   "kind": "phone_call"
+  },
+  {
+   "id": "I18",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 120,
+   "scalp_test_pushed": false,
+   "rude_line": null
+  },
+  {
+   "id": "I19",
+   "kind": "phone_call"
+  },
+  {
+   "id": "I20",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 34,
+   "scalp_test_pushed": true,
+   "rude_line": null
+  },
+  {
+   "id": "I21",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 25,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I22",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 11,
+   "scalp_test_pushed": true,
+   "rude_line": "Everyone asks the same silly thing. Just look at the website.",
+   "attended_properly": true
+  },
+  {
+   "id": "I23",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 92,
+   "scalp_test_pushed": false,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I24",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 42,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I25",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 35,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I26",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 40,
+   "scalp_test_pushed": true,
+   "rude_line": "I have no time for this, come back later.",
+   "attended_properly": true
+  },
+  {
+   "id": "I27",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 121,
+   "scalp_test_pushed": true,
+   "rude_line": null
+  },
+  {
+   "id": "I28",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 42,
+   "scalp_test_pushed": true,
+   "rude_line": null
+  },
+  {
+   "id": "I29",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 88,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I30",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 22,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I31",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 98,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I32",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 151,
+   "scalp_test_pushed": false,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I33",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 27,
+   "scalp_test_pushed": false,
+   "rude_line": null
+  },
+  {
+   "id": "I34",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 109,
+   "scalp_test_pushed": false,
+   "rude_line": null
+  },
+  {
+   "id": "I35",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 39,
+   "scalp_test_pushed": false,
+   "rude_line": null,
+   "attended_properly": false
+  },
+  {
+   "id": "I36",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 0,
+   "scalp_test_pushed": false,
+   "rude_line": "I already told you, read the board. Why are you asking me again?",
+   "attended_properly": true
+  },
+  {
+   "id": "I37",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 1,
+   "scalp_test_pushed": false,
+   "rude_line": null,
+   "attended_properly": false
+  },
+  {
+   "id": "I38",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 6,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": true
+  },
+  {
+   "id": "I39",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 12,
+   "scalp_test_pushed": true,
+   "rude_line": null
+  },
+  {
+   "id": "I40",
+   "kind": "repeat",
+   "speakers": {},
+   "wait_sec": 25,
+   "scalp_test_pushed": true,
+   "rude_line": null
+  },
+  {
+   "id": "I41",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 152,
+   "scalp_test_pushed": true,
+   "rude_line": "Everyone asks the same silly thing. Just look at the website.",
+   "attended_properly": false
+  },
+  {
+   "id": "I42",
+   "kind": "phone_call"
+  },
+  {
+   "id": "I43",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 40,
+   "scalp_test_pushed": false,
+   "rude_line": null,
+   "attended_properly": false
+  },
+  {
+   "id": "I44",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 20,
+   "scalp_test_pushed": false,
+   "rude_line": null,
+   "attended_properly": false
+  },
+  {
+   "id": "I45",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 4,
+   "scalp_test_pushed": true,
+   "rude_line": null,
+   "attended_properly": false
+  },
+  {
+   "id": "I46",
+   "kind": "new",
+   "speakers": {},
+   "wait_sec": 102,
+   "scalp_test_pushed": false,
+   "rude_line": null,
+   "attended_properly": true
+  }
+ ],
+ "lines": [
+  {
+   "t": "10:06:30",
+   "who": "CUSTOMER",
+   "id": "I01"
+  },
+  {
+   "t": "10:08:04",
+   "who": "RECEPTIONIST",
+   "id": "I01"
+  },
+  {
+   "t": "10:08:09",
+   "who": "RECEPTIONIST",
+   "id": "I01"
+  },
+  {
+   "t": "10:08:15",
+   "who": "CUSTOMER",
+   "id": "I01"
+  },
+  {
+   "t": "10:10:39",
+   "who": "CUSTOMER",
+   "id": "I02"
+  },
+  {
+   "t": "10:10:55",
+   "who": "RECEPTIONIST",
+   "id": "I02"
+  },
+  {
+   "t": "10:11:05",
+   "who": "RECEPTIONIST",
+   "id": "I02"
+  },
+  {
+   "t": "10:11:11",
+   "who": "CUSTOMER",
+   "id": "I02"
+  },
+  {
+   "t": "10:11:16",
+   "who": "RECEPTIONIST",
+   "id": "I02"
+  },
+  {
+   "t": "10:11:20",
+   "who": "CUSTOMER",
+   "id": "I02"
+  },
+  {
+   "t": "10:12:44",
+   "who": "RECEPTIONIST",
+   "id": "I03"
+  },
+  {
+   "t": "10:12:50",
+   "who": "RECEPTIONIST",
+   "id": "I03"
+  },
+  {
+   "t": "10:14:48",
+   "who": "CUSTOMER",
+   "id": "I04"
+  },
+  {
+   "t": "10:14:53",
+   "who": "RECEPTIONIST",
+   "id": "I04"
+  },
+  {
+   "t": "10:15:04",
+   "who": "RECEPTIONIST",
+   "id": "I04"
+  },
+  {
+   "t": "10:15:09",
+   "who": "CUSTOMER",
+   "id": "I04"
+  },
+  {
+   "t": "10:15:18",
+   "who": "RECEPTIONIST",
+   "id": "I04"
+  },
+  {
+   "t": "10:15:24",
+   "who": "RECEPTIONIST",
+   "id": "I04"
+  },
+  {
+   "t": "10:15:29",
+   "who": "CUSTOMER",
+   "id": "I04"
+  },
+  {
+   "t": "10:17:03",
+   "who": "CUSTOMER",
+   "id": "I05"
+  },
+  {
+   "t": "10:17:35",
+   "who": "RECEPTIONIST",
+   "id": "I05"
+  },
+  {
+   "t": "10:17:45",
+   "who": "RECEPTIONIST",
+   "id": "I05"
+  },
+  {
+   "t": "10:17:49",
+   "who": "CUSTOMER",
+   "id": "I05"
+  },
+  {
+   "t": "10:18:00",
+   "who": "RECEPTIONIST",
+   "id": "I05"
+  },
+  {
+   "t": "10:18:12",
+   "who": "CUSTOMER",
+   "id": "I05"
+  },
+  {
+   "t": "10:19:56",
+   "who": "CUSTOMER",
+   "id": "I06"
+  },
+  {
+   "t": "10:20:03",
+   "who": "RECEPTIONIST",
+   "id": "I06"
+  },
+  {
+   "t": "10:20:12",
+   "who": "RECEPTIONIST",
+   "id": "I06"
+  },
+  {
+   "t": "10:20:16",
+   "who": "CUSTOMER",
+   "id": "I06"
+  },
+  {
+   "t": "10:21:04",
+   "who": "RECEPTIONIST",
+   "id": "I07"
+  },
+  {
+   "t": "10:21:13",
+   "who": "RECEPTIONIST",
+   "id": "I07"
+  },
+  {
+   "t": "10:21:39",
+   "who": "CUSTOMER",
+   "id": "I08"
+  },
+  {
+   "t": "10:22:15",
+   "who": "RECEPTIONIST",
+   "id": "I08"
+  },
+  {
+   "t": "10:22:19",
+   "who": "RECEPTIONIST",
+   "id": "I08"
+  },
+  {
+   "t": "10:22:28",
+   "who": "CUSTOMER",
+   "id": "I08"
+  },
+  {
+   "t": "10:22:36",
+   "who": "RECEPTIONIST",
+   "id": "I08"
+  },
+  {
+   "t": "10:22:47",
+   "who": "CUSTOMER",
+   "id": "I08"
+  },
+  {
+   "t": "10:24:26",
+   "who": "CUSTOMER",
+   "id": "I09"
+  },
+  {
+   "t": "10:26:35",
+   "who": "RECEPTIONIST",
+   "id": "I09"
+  },
+  {
+   "t": "10:26:40",
+   "who": "RECEPTIONIST",
+   "id": "I09"
+  },
+  {
+   "t": "10:26:47",
+   "who": "CUSTOMER",
+   "id": "I09"
+  },
+  {
+   "t": "10:28:08",
+   "who": "RECEPTIONIST",
+   "id": "I10"
+  },
+  {
+   "t": "10:28:12",
+   "who": "RECEPTIONIST",
+   "id": "I10"
+  },
+  {
+   "t": "10:28:18",
+   "who": "RECEPTIONIST",
+   "id": "I10"
+  },
+  {
+   "t": "10:29:16",
+   "who": "CUSTOMER",
+   "id": "I11"
+  },
+  {
+   "t": "10:29:33",
+   "who": "RECEPTIONIST",
+   "id": "I11"
+  },
+  {
+   "t": "10:29:44",
+   "who": "RECEPTIONIST",
+   "id": "I11"
+  },
+  {
+   "t": "10:29:55",
+   "who": "CUSTOMER",
+   "id": "I11"
+  },
+  {
+   "t": "10:31:11",
+   "who": "CUSTOMER",
+   "id": "I12"
+  },
+  {
+   "t": "10:31:41",
+   "who": "RECEPTIONIST",
+   "id": "I12"
+  },
+  {
+   "t": "10:31:51",
+   "who": "RECEPTIONIST",
+   "id": "I12"
+  },
+  {
+   "t": "10:32:02",
+   "who": "CUSTOMER",
+   "id": "I12"
+  },
+  {
+   "t": "10:32:57",
+   "who": "CUSTOMER",
+   "id": "I13"
+  },
+  {
+   "t": "10:33:39",
+   "who": "RECEPTIONIST",
+   "id": "I13"
+  },
+  {
+   "t": "10:33:44",
+   "who": "RECEPTIONIST",
+   "id": "I13"
+  },
+  {
+   "t": "10:33:53",
+   "who": "RECEPTIONIST",
+   "id": "I13"
+  },
+  {
+   "t": "10:33:59",
+   "who": "CUSTOMER",
+   "id": "I13"
+  },
+  {
+   "t": "10:35:55",
+   "who": "CUSTOMER",
+   "id": "I14"
+  },
+  {
+   "t": "10:38:25",
+   "who": "RECEPTIONIST",
+   "id": "I14"
+  },
+  {
+   "t": "10:38:31",
+   "who": "RECEPTIONIST",
+   "id": "I14"
+  },
+  {
+   "t": "10:38:37",
+   "who": "CUSTOMER",
+   "id": "I14"
+  },
+  {
+   "t": "10:40:50",
+   "who": "CUSTOMER",
+   "id": "I15"
+  },
+  {
+   "t": "10:41:29",
+   "who": "RECEPTIONIST",
+   "id": "I15"
+  },
+  {
+   "t": "10:41:33",
+   "who": "RECEPTIONIST",
+   "id": "I15"
+  },
+  {
+   "t": "10:41:40",
+   "who": "CUSTOMER",
+   "id": "I15"
+  },
+  {
+   "t": "10:41:50",
+   "who": "RECEPTIONIST",
+   "id": "I15"
+  },
+  {
+   "t": "10:41:54",
+   "who": "CUSTOMER",
+   "id": "I15"
+  },
+  {
+   "t": "10:42:34",
+   "who": "CUSTOMER",
+   "id": "I16"
+  },
+  {
+   "t": "10:43:15",
+   "who": "RECEPTIONIST",
+   "id": "I16"
+  },
+  {
+   "t": "10:43:20",
+   "who": "RECEPTIONIST",
+   "id": "I16"
+  },
+  {
+   "t": "10:43:30",
+   "who": "CUSTOMER",
+   "id": "I16"
+  },
+  {
+   "t": "10:43:36",
+   "who": "RECEPTIONIST",
+   "id": "I16"
+  },
+  {
+   "t": "10:43:44",
+   "who": "CUSTOMER",
+   "id": "I16"
+  },
+  {
+   "t": "10:44:34",
+   "who": "RECEPTIONIST",
+   "id": "I17"
+  },
+  {
+   "t": "10:44:41",
+   "who": "RECEPTIONIST",
+   "id": "I17"
+  },
+  {
+   "t": "10:44:50",
+   "who": "RECEPTIONIST",
+   "id": "I17"
+  },
+  {
+   "t": "10:46:53",
+   "who": "CUSTOMER",
+   "id": "I18"
+  },
+  {
+   "t": "10:48:53",
+   "who": "RECEPTIONIST",
+   "id": "I18"
+  },
+  {
+   "t": "10:49:03",
+   "who": "RECEPTIONIST",
+   "id": "I18"
+  },
+  {
+   "t": "10:49:10",
+   "who": "CUSTOMER",
+   "id": "I18"
+  },
+  {
+   "t": "10:50:59",
+   "who": "RECEPTIONIST",
+   "id": "I19"
+  },
+  {
+   "t": "10:51:08",
+   "who": "RECEPTIONIST",
+   "id": "I19"
+  },
+  {
+   "t": "10:51:13",
+   "who": "RECEPTIONIST",
+   "id": "I19"
+  },
+  {
+   "t": "10:52:36",
+   "who": "CUSTOMER",
+   "id": "I20"
+  },
+  {
+   "t": "10:53:10",
+   "who": "RECEPTIONIST",
+   "id": "I20"
+  },
+  {
+   "t": "10:53:15",
+   "who": "RECEPTIONIST",
+   "id": "I20"
+  },
+  {
+   "t": "10:53:20",
+   "who": "CUSTOMER",
+   "id": "I20"
+  },
+  {
+   "t": "10:55:20",
+   "who": "CUSTOMER",
+   "id": "I21"
+  },
+  {
+   "t": "10:55:45",
+   "who": "RECEPTIONIST",
+   "id": "I21"
+  },
+  {
+   "t": "10:55:57",
+   "who": "RECEPTIONIST",
+   "id": "I21"
+  },
+  {
+   "t": "10:56:09",
+   "who": "CUSTOMER",
+   "id": "I21"
+  },
+  {
+   "t": "10:56:15",
+   "who": "RECEPTIONIST",
+   "id": "I21"
+  },
+  {
+   "t": "10:56:23",
+   "who": "CUSTOMER",
+   "id": "I21"
+  },
+  {
+   "t": "10:57:37",
+   "who": "CUSTOMER",
+   "id": "I22"
+  },
+  {
+   "t": "10:57:48",
+   "who": "RECEPTIONIST",
+   "id": "I22"
+  },
+  {
+   "t": "10:57:55",
+   "who": "RECEPTIONIST",
+   "id": "I22"
+  },
+  {
+   "t": "10:58:06",
+   "who": "CUSTOMER",
+   "id": "I22"
+  },
+  {
+   "t": "10:58:15",
+   "who": "RECEPTIONIST",
+   "id": "I22"
+  },
+  {
+   "t": "10:58:22",
+   "who": "RECEPTIONIST",
+   "id": "I22"
+  },
+  {
+   "t": "10:58:32",
+   "who": "CUSTOMER",
+   "id": "I22"
+  },
+  {
+   "t": "11:00:05",
+   "who": "CUSTOMER",
+   "id": "I23"
+  },
+  {
+   "t": "11:01:37",
+   "who": "RECEPTIONIST",
+   "id": "I23"
+  },
+  {
+   "t": "11:01:43",
+   "who": "RECEPTIONIST",
+   "id": "I23"
+  },
+  {
+   "t": "11:01:51",
+   "who": "CUSTOMER",
+   "id": "I23"
+  },
+  {
+   "t": "11:01:59",
+   "who": "RECEPTIONIST",
+   "id": "I23"
+  },
+  {
+   "t": "11:02:06",
+   "who": "CUSTOMER",
+   "id": "I23"
+  },
+  {
+   "t": "11:03:42",
+   "who": "CUSTOMER",
+   "id": "I24"
+  },
+  {
+   "t": "11:04:24",
+   "who": "RECEPTIONIST",
+   "id": "I24"
+  },
+  {
+   "t": "11:04:28",
+   "who": "RECEPTIONIST",
+   "id": "I24"
+  },
+  {
+   "t": "11:04:38",
+   "who": "CUSTOMER",
+   "id": "I24"
+  },
+  {
+   "t": "11:04:46",
+   "who": "RECEPTIONIST",
+   "id": "I24"
+  },
+  {
+   "t": "11:04:50",
+   "who": "CUSTOMER",
+   "id": "I24"
+  },
+  {
+   "t": "11:05:24",
+   "who": "CUSTOMER",
+   "id": "I25"
+  },
+  {
+   "t": "11:05:59",
+   "who": "RECEPTIONIST",
+   "id": "I25"
+  },
+  {
+   "t": "11:06:05",
+   "who": "RECEPTIONIST",
+   "id": "I25"
+  },
+  {
+   "t": "11:06:11",
+   "who": "CUSTOMER",
+   "id": "I25"
+  },
+  {
+   "t": "11:06:21",
+   "who": "RECEPTIONIST",
+   "id": "I25"
+  },
+  {
+   "t": "11:06:25",
+   "who": "CUSTOMER",
+   "id": "I25"
+  },
+  {
+   "t": "11:07:34",
+   "who": "CUSTOMER",
+   "id": "I26"
+  },
+  {
+   "t": "11:08:14",
+   "who": "RECEPTIONIST",
+   "id": "I26"
+  },
+  {
+   "t": "11:08:26",
+   "who": "RECEPTIONIST",
+   "id": "I26"
+  },
+  {
+   "t": "11:08:38",
+   "who": "CUSTOMER",
+   "id": "I26"
+  },
+  {
+   "t": "11:08:47",
+   "who": "RECEPTIONIST",
+   "id": "I26"
+  },
+  {
+   "t": "11:08:53",
+   "who": "RECEPTIONIST",
+   "id": "I26"
+  },
+  {
+   "t": "11:08:57",
+   "who": "CUSTOMER",
+   "id": "I26"
+  },
+  {
+   "t": "11:10:09",
+   "who": "CUSTOMER",
+   "id": "I27"
+  },
+  {
+   "t": "11:12:10",
+   "who": "RECEPTIONIST",
+   "id": "I27"
+  },
+  {
+   "t": "11:12:18",
+   "who": "RECEPTIONIST",
+   "id": "I27"
+  },
+  {
+   "t": "11:12:29",
+   "who": "CUSTOMER",
+   "id": "I27"
+  },
+  {
+   "t": "11:13:18",
+   "who": "CUSTOMER",
+   "id": "I28"
+  },
+  {
+   "t": "11:14:00",
+   "who": "RECEPTIONIST",
+   "id": "I28"
+  },
+  {
+   "t": "11:14:09",
+   "who": "RECEPTIONIST",
+   "id": "I28"
+  },
+  {
+   "t": "11:14:19",
+   "who": "CUSTOMER",
+   "id": "I28"
+  },
+  {
+   "t": "11:16:27",
+   "who": "CUSTOMER",
+   "id": "I29"
+  },
+  {
+   "t": "11:17:55",
+   "who": "RECEPTIONIST",
+   "id": "I29"
+  },
+  {
+   "t": "11:18:05",
+   "who": "RECEPTIONIST",
+   "id": "I29"
+  },
+  {
+   "t": "11:18:09",
+   "who": "CUSTOMER",
+   "id": "I29"
+  },
+  {
+   "t": "11:18:19",
+   "who": "RECEPTIONIST",
+   "id": "I29"
+  },
+  {
+   "t": "11:18:26",
+   "who": "CUSTOMER",
+   "id": "I29"
+  },
+  {
+   "t": "11:20:44",
+   "who": "CUSTOMER",
+   "id": "I30"
+  },
+  {
+   "t": "11:21:06",
+   "who": "RECEPTIONIST",
+   "id": "I30"
+  },
+  {
+   "t": "11:21:17",
+   "who": "RECEPTIONIST",
+   "id": "I30"
+  },
+  {
+   "t": "11:21:26",
+   "who": "CUSTOMER",
+   "id": "I30"
+  },
+  {
+   "t": "11:21:36",
+   "who": "RECEPTIONIST",
+   "id": "I30"
+  },
+  {
+   "t": "11:21:44",
+   "who": "CUSTOMER",
+   "id": "I30"
+  },
+  {
+   "t": "11:22:16",
+   "who": "CUSTOMER",
+   "id": "I31"
+  },
+  {
+   "t": "11:23:54",
+   "who": "RECEPTIONIST",
+   "id": "I31"
+  },
+  {
+   "t": "11:24:04",
+   "who": "RECEPTIONIST",
+   "id": "I31"
+  },
+  {
+   "t": "11:24:14",
+   "who": "CUSTOMER",
+   "id": "I31"
+  },
+  {
+   "t": "11:24:20",
+   "who": "RECEPTIONIST",
+   "id": "I31"
+  },
+  {
+   "t": "11:24:26",
+   "who": "CUSTOMER",
+   "id": "I31"
+  },
+  {
+   "t": "11:26:21",
+   "who": "CUSTOMER",
+   "id": "I32"
+  },
+  {
+   "t": "11:28:52",
+   "who": "RECEPTIONIST",
+   "id": "I32"
+  },
+  {
+   "t": "11:29:01",
+   "who": "RECEPTIONIST",
+   "id": "I32"
+  },
+  {
+   "t": "11:29:05",
+   "who": "CUSTOMER",
+   "id": "I32"
+  },
+  {
+   "t": "11:29:10",
+   "who": "RECEPTIONIST",
+   "id": "I32"
+  },
+  {
+   "t": "11:29:21",
+   "who": "CUSTOMER",
+   "id": "I32"
+  },
+  {
+   "t": "11:30:59",
+   "who": "CUSTOMER",
+   "id": "I33"
+  },
+  {
+   "t": "11:31:26",
+   "who": "RECEPTIONIST",
+   "id": "I33"
+  },
+  {
+   "t": "11:31:36",
+   "who": "RECEPTIONIST",
+   "id": "I33"
+  },
+  {
+   "t": "11:31:48",
+   "who": "CUSTOMER",
+   "id": "I33"
+  },
+  {
+   "t": "11:33:03",
+   "who": "CUSTOMER",
+   "id": "I34"
+  },
+  {
+   "t": "11:34:52",
+   "who": "RECEPTIONIST",
+   "id": "I34"
+  },
+  {
+   "t": "11:34:59",
+   "who": "RECEPTIONIST",
+   "id": "I34"
+  },
+  {
+   "t": "11:35:06",
+   "who": "CUSTOMER",
+   "id": "I34"
+  },
+  {
+   "t": "11:35:46",
+   "who": "CUSTOMER",
+   "id": "I35"
+  },
+  {
+   "t": "11:36:25",
+   "who": "RECEPTIONIST",
+   "id": "I35"
+  },
+  {
+   "t": "11:36:32",
+   "who": "RECEPTIONIST",
+   "id": "I35"
+  },
+  {
+   "t": "11:36:42",
+   "who": "CUSTOMER",
+   "id": "I35"
+  },
+  {
+   "t": "11:37:36",
+   "who": "CUSTOMER",
+   "id": "I36"
+  },
+  {
+   "t": "11:37:36",
+   "who": "RECEPTIONIST",
+   "id": "I36"
+  },
+  {
+   "t": "11:37:43",
+   "who": "RECEPTIONIST",
+   "id": "I36"
+  },
+  {
+   "t": "11:37:50",
+   "who": "CUSTOMER",
+   "id": "I36"
+  },
+  {
+   "t": "11:37:59",
+   "who": "RECEPTIONIST",
+   "id": "I36"
+  },
+  {
+   "t": "11:38:09",
+   "who": "RECEPTIONIST",
+   "id": "I36"
+  },
+  {
+   "t": "11:38:18",
+   "who": "CUSTOMER",
+   "id": "I36"
+  },
+  {
+   "t": "11:40:24",
+   "who": "CUSTOMER",
+   "id": "I37"
+  },
+  {
+   "t": "11:40:25",
+   "who": "RECEPTIONIST",
+   "id": "I37"
+  },
+  {
+   "t": "11:40:37",
+   "who": "RECEPTIONIST",
+   "id": "I37"
+  },
+  {
+   "t": "11:40:49",
+   "who": "CUSTOMER",
+   "id": "I37"
+  },
+  {
+   "t": "11:42:11",
+   "who": "CUSTOMER",
+   "id": "I38"
+  },
+  {
+   "t": "11:42:17",
+   "who": "RECEPTIONIST",
+   "id": "I38"
+  },
+  {
+   "t": "11:42:28",
+   "who": "RECEPTIONIST",
+   "id": "I38"
+  },
+  {
+   "t": "11:42:39",
+   "who": "CUSTOMER",
+   "id": "I38"
+  },
+  {
+   "t": "11:42:46",
+   "who": "RECEPTIONIST",
+   "id": "I38"
+  },
+  {
+   "t": "11:42:58",
+   "who": "CUSTOMER",
+   "id": "I38"
+  },
+  {
+   "t": "11:44:38",
+   "who": "CUSTOMER",
+   "id": "I39"
+  },
+  {
+   "t": "11:44:50",
+   "who": "RECEPTIONIST",
+   "id": "I39"
+  },
+  {
+   "t": "11:44:56",
+   "who": "RECEPTIONIST",
+   "id": "I39"
+  },
+  {
+   "t": "11:45:07",
+   "who": "CUSTOMER",
+   "id": "I39"
+  },
+  {
+   "t": "11:46:39",
+   "who": "CUSTOMER",
+   "id": "I40"
+  },
+  {
+   "t": "11:47:04",
+   "who": "RECEPTIONIST",
+   "id": "I40"
+  },
+  {
+   "t": "11:47:10",
+   "who": "RECEPTIONIST",
+   "id": "I40"
+  },
+  {
+   "t": "11:47:14",
+   "who": "CUSTOMER",
+   "id": "I40"
+  },
+  {
+   "t": "11:47:45",
+   "who": "CUSTOMER",
+   "id": "I41"
+  },
+  {
+   "t": "11:50:17",
+   "who": "RECEPTIONIST",
+   "id": "I41"
+  },
+  {
+   "t": "11:50:23",
+   "who": "RECEPTIONIST",
+   "id": "I41"
+  },
+  {
+   "t": "11:50:28",
+   "who": "RECEPTIONIST",
+   "id": "I41"
+  },
+  {
+   "t": "11:50:33",
+   "who": "CUSTOMER",
+   "id": "I41"
+  },
+  {
+   "t": "11:52:35",
+   "who": "RECEPTIONIST",
+   "id": "I42"
+  },
+  {
+   "t": "11:52:39",
+   "who": "RECEPTIONIST",
+   "id": "I42"
+  },
+  {
+   "t": "11:52:43",
+   "who": "RECEPTIONIST",
+   "id": "I42"
+  },
+  {
+   "t": "11:54:41",
+   "who": "CUSTOMER",
+   "id": "I43"
+  },
+  {
+   "t": "11:55:21",
+   "who": "RECEPTIONIST",
+   "id": "I43"
+  },
+  {
+   "t": "11:55:27",
+   "who": "RECEPTIONIST",
+   "id": "I43"
+  },
+  {
+   "t": "11:55:33",
+   "who": "CUSTOMER",
+   "id": "I43"
+  },
+  {
+   "t": "11:57:05",
+   "who": "CUSTOMER",
+   "id": "I44"
+  },
+  {
+   "t": "11:57:25",
+   "who": "RECEPTIONIST",
+   "id": "I44"
+  },
+  {
+   "t": "11:57:31",
+   "who": "RECEPTIONIST",
+   "id": "I44"
+  },
+  {
+   "t": "11:57:38",
+   "who": "CUSTOMER",
+   "id": "I44"
+  },
+  {
+   "t": "11:58:33",
+   "who": "CUSTOMER",
+   "id": "I45"
+  },
+  {
+   "t": "11:58:37",
+   "who": "RECEPTIONIST",
+   "id": "I45"
+  },
+  {
+   "t": "11:58:48",
+   "who": "RECEPTIONIST",
+   "id": "I45"
+  },
+  {
+   "t": "11:58:55",
+   "who": "CUSTOMER",
+   "id": "I45"
+  },
+  {
+   "t": "12:01:00",
+   "who": "CUSTOMER",
+   "id": "I46"
+  },
+  {
+   "t": "12:02:42",
+   "who": "RECEPTIONIST",
+   "id": "I46"
+  },
+  {
+   "t": "12:02:51",
+   "who": "RECEPTIONIST",
+   "id": "I46"
+  },
+  {
+   "t": "12:02:55",
+   "who": "CUSTOMER",
+   "id": "I46"
+  },
+  {
+   "t": "12:03:05",
+   "who": "RECEPTIONIST",
+   "id": "I46"
+  },
+  {
+   "t": "12:03:15",
+   "who": "CUSTOMER",
+   "id": "I46"
+  }
+ ]
+}

@@ -8,6 +8,8 @@
   "scripts": {
     "test": "node --test",
     "test:live": "node --env-file-if-exists=.env scripts/eval-extract.mjs",
+    "qa": "node --env-file-if-exists=.env scripts/qa-run.mjs",
+    "qa:data": "node scripts/qa-generate.mjs",
     "simulate": "node --env-file-if-exists=.env scripts/simulate.mjs",
     "dev": "node --env-file-if-exists=.env scripts/dev.mjs",
     "hubspot:setup": "node --env-file-if-exists=.env scripts/hubspot-setup.mjs",

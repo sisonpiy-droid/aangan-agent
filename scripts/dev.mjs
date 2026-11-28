@@ -47,5 +47,7 @@ createServer(async (req, res) => {
     res.writeHead(out.status, Object.fromEntries(out.headers)).end(Buffer.from(await out.arrayBuffer()));
     return;
   }
+  const file = { '/qa.html': 'text/html; charset=utf-8', '/qa-result.json': 'application/json' }[url.pathname]; // like Vercel's static public/
+  if (file) { res.writeHead(200, { 'content-type': file }).end(readFileSync(new URL('../public' + url.pathname, import.meta.url))); return; }
   res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(readFileSync(new URL('../public/index.html', import.meta.url)));
 }).listen(3400, () => console.log(`http://localhost:3400  (storage: ${usingMemory() ? 'memory + simulated calls' : 'Supabase'})`));
